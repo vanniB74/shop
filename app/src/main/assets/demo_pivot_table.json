@@ -1,0 +1,119 @@
+{
+  "metadata": {
+    "description": "Tabella Pivot Dati Demo isolata dal codice applicativo per test Prototipo Bari (20 prodotti + casi limite G2/G3/G4/G6/G13)",
+    "city": "Bari",
+    "version": "1.0.0"
+  },
+  "stores": [
+    {
+      "chainSlug": "carrefour-iper",
+      "chainName": "Carrefour Iper Bari",
+      "storeArea": "Bari - Japigia / Mongolfiera",
+      "formato": "Ipermercato",
+      "distanceKm": 5.4,
+      "travelMinutes": 13,
+      "startDate": "2026-11-24",
+      "endDate": "2026-12-07"
+    },
+    {
+      "chainSlug": "conad",
+      "chainName": "Conad Superstore Bari",
+      "storeArea": "Bari - Poggiofranco",
+      "formato": "Supermercato",
+      "distanceKm": 2.8,
+      "travelMinutes": 8,
+      "startDate": "2026-11-25",
+      "endDate": "2026-12-06"
+    },
+    {
+      "chainSlug": "lidl",
+      "chainName": "Lidl Bari",
+      "storeArea": "Bari - San Paolo / Via Napoli",
+      "formato": "Discount",
+      "distanceKm": 4.1,
+      "travelMinutes": 11,
+      "startDate": "2026-11-24",
+      "endDate": "2026-12-06"
+    },
+    {
+      "chainSlug": "eurospin",
+      "chainName": "Eurospin Bari (Volantino Scaduto Test G13)",
+      "storeArea": "Bari - Carbonara",
+      "formato": "Hard Discount",
+      "distanceKm": 6.2,
+      "travelMinutes": 15,
+      "startDate": "2026-11-01",
+      "endDate": "2026-11-15"
+    }
+  ],
+  "demoOffers": [
+    { "chainSlug": "conad", "chainName": "Conad Superstore Bari", "storeArea": "Bari - Poggiofranco", "productName": "Olio extravergine di oliva", "brand": "Pantaleo", "category": "Condimenti", "format": "1 litro", "unit": "L", "price": 7.49, "unitPrice": 7.49, "startDate": "2026-11-25", "endDate": "2026-12-06", "conditions": "Offerta valida per tutti", "pageNumber": 2 },
+    { "chainSlug": "carrefour-iper", "chainName": "Carrefour Iper Bari", "storeArea": "Bari - Japigia", "productName": "Olio extravergine di oliva", "brand": "De Santis", "category": "Condimenti", "format": "1 litro", "unit": "L", "price": 8.29, "unitPrice": 8.29, "startDate": "2026-11-24", "endDate": "2026-12-07", "conditions": "Con Carta Payback", "pageNumber": 3 },
+    { "chainSlug": "lidl", "chainName": "Lidl Bari", "storeArea": "Bari - Via Napoli", "productName": "Olio extravergine di oliva", "brand": "Primadonna", "category": "Condimenti", "format": "1 litro", "unit": "L", "price": 6.99, "unitPrice": 6.99, "startDate": "2026-11-24", "endDate": "2026-12-06", "conditions": "Marca insegna", "pageNumber": 1 },
+
+    { "chainSlug": "conad", "chainName": "Conad Superstore Bari", "storeArea": "Bari - Poggiofranco", "productName": "Olio di sansa", "brand": "Conad", "category": "Condimenti", "format": "1 litro", "unit": "L", "price": 4.49, "unitPrice": 4.49, "startDate": "2026-11-25", "endDate": "2026-12-06", "conditions": "", "pageNumber": 4 },
+    { "chainSlug": "carrefour-iper", "chainName": "Carrefour Iper Bari", "storeArea": "Bari - Japigia", "productName": "Olio di sansa", "brand": "Sasso", "category": "Condimenti", "format": "1 litro", "unit": "L", "price": 4.89, "unitPrice": 4.89, "startDate": "2026-11-24", "endDate": "2026-12-07", "conditions": "", "pageNumber": 5 },
+
+    { "chainSlug": "conad", "chainName": "Conad Superstore Bari", "storeArea": "Bari - Poggiofranco", "productName": "Pasta di semola (spaghetti)", "brand": "Barilla", "category": "Pasta e riso", "format": "500 g", "unit": "kg", "price": 0.89, "unitPrice": 1.78, "startDate": "2026-11-25", "endDate": "2026-12-06", "conditions": "Max 6 pezzi", "pageNumber": 1 },
+    { "chainSlug": "carrefour-iper", "chainName": "Carrefour Iper Bari", "storeArea": "Bari - Japigia", "productName": "Pasta di semola (spaghetti)", "brand": "De Cecco", "category": "Pasta e riso", "format": "500 g", "unit": "kg", "price": 1.19, "unitPrice": 2.38, "startDate": "2026-11-24", "endDate": "2026-12-07", "conditions": "", "pageNumber": 2 },
+    { "chainSlug": "lidl", "chainName": "Lidl Bari", "storeArea": "Bari - Via Napoli", "productName": "Pasta di semola (spaghetti)", "brand": "Combino", "category": "Pasta e riso", "format": "500 g", "unit": "kg", "price": 0.65, "unitPrice": 1.30, "startDate": "2026-11-24", "endDate": "2026-12-06", "conditions": "Marca insegna", "pageNumber": 2 },
+
+    { "chainSlug": "conad", "chainName": "Conad Superstore Bari", "storeArea": "Bari - Poggiofranco", "productName": "Passata di pomodoro", "brand": "Cirio", "category": "Conserve", "format": "700 g", "unit": "kg", "price": 1.15, "unitPrice": 1.64, "startDate": "2026-11-25", "endDate": "2026-12-06", "conditions": "", "pageNumber": 3 },
+    { "chainSlug": "carrefour-iper", "chainName": "Carrefour Iper Bari", "storeArea": "Bari - Japigia", "productName": "Passata di pomodoro", "brand": "Mutti", "category": "Conserve", "format": "700 g", "unit": "kg", "price": 1.29, "unitPrice": 1.84, "startDate": "2026-11-24", "endDate": "2026-12-07", "conditions": "", "pageNumber": 4 },
+    { "chainSlug": "lidl", "chainName": "Lidl Bari", "storeArea": "Bari - Via Napoli", "productName": "Passata di pomodoro", "brand": "Italiamo", "category": "Conserve", "format": "700 g", "unit": "kg", "price": 0.99, "unitPrice": 0.99, "startDate": "2026-11-24", "endDate": "2026-12-06", "conditions": "Nota test G6: €/kg incoerente con 700g (atteso 1.41)", "pageNumber": 3 },
+
+    { "chainSlug": "conad", "chainName": "Conad Superstore Bari", "storeArea": "Bari - Poggiofranco", "productName": "Latte intero UHT", "brand": "Granarolo", "category": "Latticini", "format": "1 litro", "unit": "L", "price": 1.19, "unitPrice": 1.19, "startDate": "2026-11-25", "endDate": "2026-12-06", "conditions": "", "pageNumber": 6 },
+    { "chainSlug": "carrefour-iper", "chainName": "Carrefour Iper Bari", "storeArea": "Bari - Japigia", "productName": "Latte intero UHT", "brand": "Parmalat", "category": "Latticini", "format": "1 litro", "unit": "L", "price": 1.15, "unitPrice": 1.15, "startDate": "2026-11-24", "endDate": "2026-12-07", "conditions": "", "pageNumber": 6 },
+    { "chainSlug": "lidl", "chainName": "Lidl Bari", "storeArea": "Bari - Via Napoli", "productName": "Latte intero UHT", "brand": "Milbona", "category": "Latticini", "format": "1 litro", "unit": "L", "price": 0.95, "unitPrice": 0.95, "startDate": "2026-11-24", "endDate": "2026-12-06", "conditions": "", "pageNumber": 4 },
+
+    { "chainSlug": "conad", "chainName": "Conad Superstore Bari", "storeArea": "Bari - Poggiofranco", "productName": "Latte parzialmente scremato", "brand": "Parmalat", "category": "Latticini", "format": "1 litro", "unit": "L", "price": 1.09, "unitPrice": 1.09, "startDate": "2026-11-25", "endDate": "2026-12-06", "conditions": "", "pageNumber": 6 },
+    { "chainSlug": "lidl", "chainName": "Lidl Bari", "storeArea": "Bari - Via Napoli", "productName": "Latte parzialmente scremato", "brand": "Milbona", "category": "Latticini", "format": "1 litro", "unit": "L", "price": 0.89, "unitPrice": 0.89, "startDate": "2026-11-24", "endDate": "2026-12-06", "conditions": "", "pageNumber": 4 },
+
+    { "chainSlug": "conad", "chainName": "Conad Superstore Bari", "storeArea": "Bari - Poggiofranco", "productName": "Acqua naturale", "brand": "San Benedetto", "category": "Bevande", "format": "6 x 1,5 litri", "unit": "L", "price": 2.10, "unitPrice": 0.23, "startDate": "2026-11-25", "endDate": "2026-12-06", "conditions": "", "pageNumber": 8 },
+    { "chainSlug": "carrefour-iper", "chainName": "Carrefour Iper Bari", "storeArea": "Bari - Japigia", "productName": "Acqua naturale", "brand": "Levissima", "category": "Bevande", "format": "6 x 1,5 litri", "unit": "L", "price": 2.40, "unitPrice": 0.27, "startDate": "2026-11-24", "endDate": "2026-12-07", "conditions": "", "pageNumber": 8 },
+    { "chainSlug": "lidl", "chainName": "Lidl Bari", "storeArea": "Bari - Via Napoli", "productName": "Acqua naturale", "brand": "Saguaro", "category": "Bevande", "format": "6 x 1,5 litri", "unit": "L", "price": 1.50, "unitPrice": 0.17, "startDate": "2026-11-24", "endDate": "2026-12-06", "conditions": "", "pageNumber": 7 },
+
+    { "chainSlug": "conad", "chainName": "Conad Superstore Bari", "storeArea": "Bari - Poggiofranco", "productName": "Caffè macinato", "brand": "Lavazza", "category": "Colazione", "format": "250 g", "unit": "kg", "price": 3.49, "unitPrice": 13.96, "startDate": "2026-11-25", "endDate": "2026-12-06", "conditions": "Qualità Rossa", "pageNumber": 5 },
+    { "chainSlug": "carrefour-iper", "chainName": "Carrefour Iper Bari", "storeArea": "Bari - Japigia", "productName": "Caffè macinato", "brand": "Kimbo", "category": "Colazione", "format": "250 g", "unit": "kg", "price": 2.99, "unitPrice": 11.96, "startDate": "2026-11-24", "endDate": "2026-12-07", "conditions": "", "pageNumber": 5 },
+    { "chainSlug": "lidl", "chainName": "Lidl Bari", "storeArea": "Bari - Via Napoli", "productName": "Caffè macinato", "brand": "Bellarom", "category": "Colazione", "format": "250 g", "unit": "kg", "price": 2.19, "unitPrice": 8.76, "startDate": "2026-11-24", "endDate": "2026-12-06", "conditions": "", "pageNumber": 6 },
+
+    { "chainSlug": "conad", "chainName": "Conad Superstore Bari", "storeArea": "Bari - Poggiofranco", "productName": "Biscotti frollini", "brand": "Mulino Bianco", "category": "Colazione", "format": "700 g", "unit": "kg", "price": 2.49, "unitPrice": 3.56, "startDate": "2026-11-25", "endDate": "2026-12-06", "conditions": "", "pageNumber": 5 },
+    { "chainSlug": "lidl", "chainName": "Lidl Bari", "storeArea": "Bari - Via Napoli", "productName": "Biscotti frollini", "brand": "Realforno", "category": "Colazione", "format": "700 g", "unit": "kg", "price": 1.69, "unitPrice": 2.41, "startDate": "2026-11-24", "endDate": "2026-12-06", "conditions": "", "pageNumber": 6 },
+
+    { "chainSlug": "conad", "chainName": "Conad Superstore Bari", "storeArea": "Bari - Poggiofranco", "productName": "Riso", "brand": "Scotti", "category": "Pasta e riso", "format": "1 kg", "unit": "kg", "price": 2.29, "unitPrice": 2.29, "startDate": "2026-11-25", "endDate": "2026-12-06", "conditions": "", "pageNumber": 2 },
+    { "chainSlug": "carrefour-iper", "chainName": "Carrefour Iper Bari", "storeArea": "Bari - Japigia", "productName": "Riso", "brand": "Gallo", "category": "Pasta e riso", "format": "1 kg", "unit": "kg", "price": 2.39, "unitPrice": 2.39, "startDate": "2026-11-24", "endDate": "2026-12-07", "conditions": "", "pageNumber": 2 },
+
+    { "chainSlug": "conad", "chainName": "Conad Superstore Bari", "storeArea": "Bari - Poggiofranco", "productName": "Zucchero", "brand": "Eridania", "category": "Dispensa", "format": "1 kg", "unit": "kg", "price": 1.39, "unitPrice": 1.39, "startDate": "2026-11-25", "endDate": "2026-12-06", "conditions": "", "pageNumber": 7 },
+    { "chainSlug": "lidl", "chainName": "Lidl Bari", "storeArea": "Bari - Via Napoli", "productName": "Zucchero", "brand": "Belbake", "category": "Dispensa", "format": "1 kg", "unit": "kg", "price": 1.19, "unitPrice": 1.19, "startDate": "2026-11-24", "endDate": "2026-12-06", "conditions": "", "pageNumber": 7 },
+
+    { "chainSlug": "carrefour-iper", "chainName": "Carrefour Iper Bari", "storeArea": "Bari - Japigia", "productName": "Farina 00", "brand": "Caputo", "category": "Dispensa", "format": "1 kg", "unit": "kg", "price": 1.15, "unitPrice": 1.15, "startDate": "2026-11-24", "endDate": "2026-12-07", "conditions": "", "pageNumber": 7 },
+    { "chainSlug": "conad", "chainName": "Conad Superstore Bari", "storeArea": "Bari - Poggiofranco", "productName": "Farina 00", "brand": "Conad", "category": "Dispensa", "format": "1 kg", "unit": "kg", "price": 0.79, "unitPrice": 0.79, "startDate": "2026-11-25", "endDate": "2026-12-06", "conditions": "", "pageNumber": 7 },
+
+    { "chainSlug": "conad", "chainName": "Conad Superstore Bari", "storeArea": "Bari - Poggiofranco", "productName": "Uova", "brand": "Conad", "category": "Freschi", "format": "6 pezzi", "unit": "pz", "price": 1.69, "unitPrice": 0.28, "startDate": "2026-11-25", "endDate": "2026-12-06", "conditions": "Allevamento a terra", "pageNumber": 9 },
+    { "chainSlug": "lidl", "chainName": "Lidl Bari", "storeArea": "Bari - Via Napoli", "productName": "Uova", "brand": "Lidl Fresco", "category": "Freschi", "format": "6 pezzi", "unit": "pz", "price": 1.45, "unitPrice": 0.24, "startDate": "2026-11-24", "endDate": "2026-12-06", "conditions": "", "pageNumber": 8 },
+
+    { "chainSlug": "conad", "chainName": "Conad Superstore Bari", "storeArea": "Bari - Poggiofranco", "productName": "Mozzarella", "brand": "Granarolo", "category": "Latticini", "format": "3 x 125 g", "unit": "kg", "price": 2.99, "unitPrice": 7.97, "startDate": "2026-11-25", "endDate": "2026-12-06", "conditions": "", "pageNumber": 10 },
+    { "chainSlug": "carrefour-iper", "chainName": "Carrefour Iper Bari", "storeArea": "Bari - Japigia", "productName": "Mozzarella", "brand": "Carrefour", "category": "Latticini", "format": "3 x 125 g", "unit": "kg", "price": 2.69, "unitPrice": 7.17, "startDate": "2026-11-24", "endDate": "2026-12-07", "conditions": "", "pageNumber": 10 },
+
+    { "chainSlug": "carrefour-iper", "chainName": "Carrefour Iper Bari", "storeArea": "Bari - Japigia", "productName": "Yogurt bianco", "brand": "Muller", "category": "Latticini", "format": "2 x 125 g", "unit": "kg", "price": 1.19, "unitPrice": 4.76, "startDate": "2026-11-24", "endDate": "2026-12-07", "conditions": "", "pageNumber": 11 },
+    { "chainSlug": "conad", "chainName": "Conad Superstore Bari", "storeArea": "Bari - Poggiofranco", "productName": "Yogurt bianco", "brand": "Danone", "category": "Latticini", "format": "2 x 125 g", "unit": "kg", "price": 1.09, "unitPrice": 4.36, "startDate": "2026-11-25", "endDate": "2026-12-06", "conditions": "", "pageNumber": 11 },
+
+    { "chainSlug": "conad", "chainName": "Conad Superstore Bari", "storeArea": "Bari - Poggiofranco", "productName": "Tonno in olio d'oliva", "brand": "Rio Mare", "category": "Conserve", "format": "3 x 80 g", "unit": "kg", "price": 3.49, "unitPrice": 14.54, "startDate": "2026-11-25", "endDate": "2026-12-06", "conditions": "", "pageNumber": 3 },
+    { "chainSlug": "carrefour-iper", "chainName": "Carrefour Iper Bari", "storeArea": "Bari - Japigia", "productName": "Tonno in olio d'oliva", "brand": "Nostromo", "category": "Conserve", "format": "3 x 80 g", "unit": "kg", "price": 2.89, "unitPrice": 12.04, "startDate": "2026-11-24", "endDate": "2026-12-07", "conditions": "", "pageNumber": 3 },
+    { "chainSlug": "lidl", "chainName": "Lidl Bari", "storeArea": "Bari - Via Napoli", "productName": "Tonno in olio d'oliva", "brand": "Nixe", "category": "Conserve", "format": "3 x 80 g", "unit": "kg", "price": 2.39, "unitPrice": 9.96, "startDate": "2026-11-24", "endDate": "2026-12-06", "conditions": "", "pageNumber": 5 },
+
+    { "chainSlug": "conad", "chainName": "Conad Superstore Bari", "storeArea": "Bari - Poggiofranco", "productName": "Legumi in scatola (ceci)", "brand": "Valfrutta", "category": "Conserve", "format": "400 g", "unit": "kg", "price": 0.99, "unitPrice": 2.48, "startDate": "2026-11-25", "endDate": "2026-12-06", "conditions": "", "pageNumber": 4 },
+    { "chainSlug": "lidl", "chainName": "Lidl Bari", "storeArea": "Bari - Via Napoli", "productName": "Legumi in scatola (ceci)", "brand": "Freshona", "category": "Conserve", "format": "400 g", "unit": "kg", "price": 0.69, "unitPrice": 1.73, "startDate": "2026-11-24", "endDate": "2026-12-06", "conditions": "", "pageNumber": 5 },
+
+    { "chainSlug": "carrefour-iper", "chainName": "Carrefour Iper Bari", "storeArea": "Bari - Japigia", "productName": "Succo di frutta", "brand": "Santal", "category": "Bevande", "format": "1 litro", "unit": "L", "price": 1.49, "unitPrice": 1.49, "startDate": "2026-11-24", "endDate": "2026-12-07", "conditions": "", "pageNumber": 8 },
+    { "chainSlug": "conad", "chainName": "Conad Superstore Bari", "storeArea": "Bari - Poggiofranco", "productName": "Succo di frutta", "brand": "Conad", "category": "Bevande", "format": "1 litro", "unit": "L", "price": 1.19, "unitPrice": 1.19, "startDate": "2026-11-25", "endDate": "2026-12-06", "conditions": "", "pageNumber": 8 },
+
+    { "chainSlug": "conad", "chainName": "Conad Superstore Bari", "storeArea": "Bari - Poggiofranco", "productName": "Carta igienica", "brand": "Scottex", "category": "Casa", "format": "12 rotoli", "unit": "rotoli", "price": 4.99, "unitPrice": 0.42, "startDate": "2026-11-25", "endDate": "2026-12-06", "conditions": "", "pageNumber": 12 },
+    { "chainSlug": "lidl", "chainName": "Lidl Bari", "storeArea": "Bari - Via Napoli", "productName": "Carta igienica", "brand": "Floralys", "category": "Casa", "format": "12 rotoli", "unit": "rotoli", "price": 3.79, "unitPrice": 0.32, "startDate": "2026-11-24", "endDate": "2026-12-06", "conditions": "", "pageNumber": 11 },
+
+    { "chainSlug": "carrefour-iper", "chainName": "Carrefour Iper Bari", "storeArea": "Bari - Japigia", "productName": "Detersivo per piatti", "brand": "Svelto", "category": "Casa", "format": "1 litro", "unit": "L", "price": 1.69, "unitPrice": 1.69, "startDate": "2026-11-24", "endDate": "2026-12-07", "conditions": "", "pageNumber": 12 },
+    { "chainSlug": "conad", "chainName": "Conad Superstore Bari", "storeArea": "Bari - Poggiofranco", "productName": "Detersivo per piatti", "brand": "Conad", "category": "Casa", "format": "1 litro", "unit": "L", "price": 1.19, "unitPrice": 1.19, "startDate": "2026-11-25", "endDate": "2026-12-06", "conditions": "", "pageNumber": 12 },
+
+    { "chainSlug": "eurospin", "chainName": "Eurospin Bari (Volantino Scaduto Test G13)", "storeArea": "Bari - Carbonara", "productName": "Olio extravergine di oliva", "brand": "Amo Essere", "category": "Condimenti", "format": "1 litro", "unit": "L", "price": 5.99, "unitPrice": 5.99, "startDate": "2026-11-01", "endDate": "2026-11-15", "conditions": "Volantino scaduto di test per Guardian G13", "pageNumber": 1 }
+  ]
+}

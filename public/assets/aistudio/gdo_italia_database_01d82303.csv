@@ -1,0 +1,180 @@
+id,regione,provincia,citta,insegna,slug_insegna,gruppo,formato
+1,Abruzzo,AQ,L'Aquila,Conad,conad,Conad Adriatico,Supermercato
+2,Abruzzo,AQ,L'Aquila,Carrefour Express,carrefour-express,Carrefour Italia,Supermercato
+3,Abruzzo,AQ,Avezzano,Oasi,oasi,Gruppo Gabrielli,Ipermercato
+4,Abruzzo,AQ,Sulmona,Eurospin,eurospin,Eurospin Italia,Hard Discount
+5,Abruzzo,CH,Chieti,Tigre,tigre,Gruppo Gabrielli,Supermercato
+6,Abruzzo,CH,Lanciano,Lidl,lidl,Lidl Italia,Discount
+7,Abruzzo,CH,Vasto,MD,md,MD S.p.A.,Discount
+8,Abruzzo,PE,Pescara,Spazio Conad,spazio-conad,Conad Adriatico,Ipermercato
+9,Abruzzo,PE,Pescara,Coal,coal,Coal,Supermercato
+10,Abruzzo,PE,Montesilvano,Todis,todis,PAC 2000A Conad,Discount
+11,Abruzzo,TE,Teramo,Oasi,oasi,Gruppo Gabrielli,Ipermercato
+12,Abruzzo,TE,Giulianova,Eurospin,eurospin,Eurospin Italia,Hard Discount
+13,Basilicata,MT,Matera,Dok,dok,Gruppo Megamark,Supermercato
+14,Basilicata,MT,Matera,Famila,famila,Gruppo Megamark,Supermercato
+15,Basilicata,MT,Policoro,Eurospin,eurospin,Eurospin Italia,Hard Discount
+16,Basilicata,PZ,Potenza,IperFuturo,iperfuturo,Gruppo Arena / VéGé,Ipermercato
+17,Basilicata,PZ,Potenza,QuiConviene,quiconviene,Gruppo Rocchetta,Supermercato
+18,Basilicata,PZ,Melfi,MD,md,MD S.p.A.,Discount
+19,Calabria,CS,Cosenza,Conad Superstore,conad-superstore,PAC 2000A Conad,Supermercato
+20,Calabria,CS,Rende,Ipercoop,ipercoop,Coop Alleanza 3.0,Ipermercato
+21,Calabria,CZ,Catanzaro,Decò,decò,Gruppo Arena,Supermercato
+22,Calabria,CZ,Lamezia Terme,Eurospin,eurospin,Eurospin Italia,Hard Discount
+23,Calabria,KR,Crotone,MD,md,MD S.p.A.,Discount
+24,Calabria,RC,Reggio Calabria,SuperConveniente,superconveniente,Gruppo Arena,Supermercato
+25,Calabria,RC,Reggio Calabria,Lidl,lidl,Lidl Italia,Discount
+26,Calabria,VV,Vibo Valentia,Despar,despar,Maiora,Supermercato
+27,Campania,AV,Avellino,Decò Maxistore,decò-maxistore,Multicedi,Supermercato
+28,Campania,BN,Benevento,Conad,conad,PAC 2000A Conad,Supermercato
+29,Campania,CE,Caserta,Ipercoop,ipercoop,Coop Alleanza 3.0,Ipermercato
+30,Campania,CE,Aversa,MD,md,MD S.p.A.,Discount
+31,Campania,NA,Napoli,Sole365,sole365,AP Commerciale / Megamark,Supermercato
+32,Campania,NA,Napoli,Superò,superò,Gruppo Superò,Supermercato
+33,Campania,NA,Giugliano in Campania,Spazio Conad,spazio-conad,PAC 2000A Conad,Ipermercato
+34,Campania,NA,Pozzuoli,Eurospin,eurospin,Eurospin Italia,Hard Discount
+35,Campania,SA,Salerno,Eté,eté,Moderna 2020,Supermercato
+36,Campania,SA,Battipaglia,Lidl,lidl,Lidl Italia,Discount
+37,Emilia-Romagna,BO,Bologna,Coop,coop,Coop Alleanza 3.0,Supermercato
+38,Emilia-Romagna,BO,Bologna,Esselunga,esselunga,Esselunga S.p.A.,Supermercato
+39,Emilia-Romagna,BO,Casalecchio di Reno,Ipercoop,ipercoop,Coop Alleanza 3.0,Ipermercato
+40,Emilia-Romagna,FE,Ferrara,Interspar,interspar,Aspiag Service,Ipermercato
+41,Emilia-Romagna,FC,Forlì,Conad,conad,CIA Conad,Supermercato
+42,Emilia-Romagna,FC,Cesena,Famila,famila,Arca / Selex,Supermercato
+43,Emilia-Romagna,MO,Modena,Spazio Conad,spazio-conad,Conad Nord Ovest,Ipermercato
+44,Emilia-Romagna,MO,Carpi,Aldi,aldi,Aldi Italia,Discount
+45,Emilia-Romagna,PR,Parma,Esselunga,esselunga,Esselunga S.p.A.,Supermercato
+46,Emilia-Romagna,PC,Piacenza,Galassia,galassia,Maxi Di / Selex,Ipermercato
+47,Emilia-Romagna,RA,Ravenna,Eurospin,eurospin,Eurospin Italia,Hard Discount
+48,Emilia-Romagna,RE,Reggio Emilia,Sigma,sigma,D.IT,Supermercato
+49,Emilia-Romagna,RN,Rimini,Lidl,lidl,Lidl Italia,Discount
+50,Friuli-Venezia Giulia,GO,Gorizia,Eurospar,eurospar,Aspiag Service,Supermercato
+51,Friuli-Venezia Giulia,PN,Pordenone,Ipercoop,ipercoop,Coop Alleanza 3.0,Ipermercato
+52,Friuli-Venezia Giulia,TS,Trieste,Despar,despar,Aspiag Service,Supermercato
+53,Friuli-Venezia Giulia,TS,Trieste,Pam,pam,Gruppo Pam,Supermercato
+54,Friuli-Venezia Giulia,UD,Udine,Interspar,interspar,Aspiag Service,Ipermercato
+55,Friuli-Venezia Giulia,UD,Udine,Aldi,aldi,Aldi Italia,Discount
+56,Lazio,FR,Frosinone,Conad,conad,PAC 2000A Conad,Supermercato
+57,Lazio,LT,Latina,Ipercoop,ipercoop,Unicoop Tirreno,Ipermercato
+58,Lazio,RI,Rieti,Tigre,tigre,Gruppo Gabrielli,Supermercato
+59,Lazio,RM,Roma,Pewex,pewex,Gruppo Gros,Supermercato
+60,Lazio,RM,Roma,CTS / Pim / Dem / IperTriscount,cts---pim---dem---ipertriscount,Gruppo Gros,Supermercato
+61,Lazio,RM,Roma,Carrefour Iper,carrefour-iper,Carrefour Italia,Ipermercato
+62,Lazio,RM,Roma,Esselunga,esselunga,Esselunga S.p.A.,Supermercato
+63,Lazio,RM,Roma,Todis,todis,PAC 2000A Conad,Discount
+64,Lazio,RM,Roma,Eurospin,eurospin,Eurospin Italia,Hard Discount
+65,Lazio,RM,Guidonia Montecelio,Lidl,lidl,Lidl Italia,Discount
+66,Lazio,VT,Viterbo,Coop,coop,Unicoop Tirreno,Supermercato
+67,Liguria,GE,Genova,Basko,basko,Gruppo Sogegross,Supermercato
+68,Liguria,GE,Genova,Ipercoop,ipercoop,Coop Liguria,Ipermercato
+69,Liguria,GE,Genova,Ekom,ekom,Gruppo Sogegross,Discount
+70,Liguria,IM,Imperia,Conad,conad,Conad Nord Ovest,Supermercato
+71,Liguria,SP,La Spezia,Esselunga,esselunga,Esselunga S.p.A.,Supermercato
+72,Liguria,SV,Savona,Eurospin,eurospin,Eurospin Italia,Hard Discount
+73,Lombardia,BG,Bergamo,Esselunga,esselunga,Esselunga S.p.A.,Supermercato
+74,Lombardia,BG,Orio al Serio,Iper La grande i,iper-la-grande-i,Gruppo Finiper,Ipermercato
+75,Lombardia,BS,Brescia,Italmark,italmark,Gruppo Italmark,Supermercato
+76,Lombardia,CO,Como,Bennet,bennet,Bennet S.p.A.,Ipermercato
+77,Lombardia,CR,Cremona,Ipercoop,ipercoop,Coop Lombardia,Ipermercato
+78,Lombardia,LC,Lecco,Iperal,iperal,Iperal Supermercati,Supermercato
+79,Lombardia,LO,Lodi,Il Gigante,il-gigante,Gruppo Il Gigante,Ipermercato
+80,Lombardia,MN,Mantova,Rossetto,rossetto,Gruppo Rossetto,Supermercato
+81,Lombardia,MI,Milano,Esselunga,esselunga,Esselunga S.p.A.,Supermercato
+82,Lombardia,MI,Milano,Unes / U2 Supermercato,unes---u2-supermercato,Gruppo Finiper,Supermercato
+83,Lombardia,MI,Assago,Carrefour Iper,carrefour-iper,Carrefour Italia,Ipermercato
+84,Lombardia,MI,Milano,Lidl,lidl,Lidl Italia,Discount
+85,Lombardia,MI,Milano,Aldi,aldi,Aldi Italia,Discount
+86,Lombardia,MB,Monza,Tigros,tigros,Tigros S.p.A.,Supermercato
+87,Lombardia,PV,Pavia,MD,md,MD S.p.A.,Discount
+88,Lombardia,SO,Sondrio,Iperal,iperal,Iperal Supermercati,Ipermercato
+89,Lombardia,VA,Varese,Tigros,tigros,Tigros S.p.A.,Supermercato
+90,Marche,AN,Ancona,Sì con Te,sì-con-te,Ce.Di. Marche,Supermercato
+91,Marche,AN,Ancona,Ipercoop,ipercoop,Coop Alleanza 3.0,Ipermercato
+92,Marche,AP,Ascoli Piceno,Oasi,oasi,Gruppo Gabrielli,Ipermercato
+93,Marche,FM,Fermo,Tigre,tigre,Gruppo Gabrielli,Supermercato
+94,Marche,MC,Macerata,Eurospin,eurospin,Eurospin Italia,Hard Discount
+95,Marche,PU,Pesaro,Conad,conad,CIA Conad,Supermercato
+96,Molise,CB,Campobasso,Spazio Conad,spazio-conad,Conad Adriatico,Ipermercato
+97,Molise,CB,Termoli,MD,md,MD S.p.A.,Discount
+98,Molise,IS,Isernia,Decò,decò,Multicedi,Supermercato
+99,Piemonte,AL,Alessandria,Bennet,bennet,Bennet S.p.A.,Ipermercato
+100,Piemonte,AT,Asti,Mercatò,mercatò,Gruppo Dimar,Supermercato
+101,Piemonte,BI,Biella,Esselunga,esselunga,Esselunga S.p.A.,Supermercato
+102,Piemonte,CN,Cuneo,Mercatò Big,mercatò-big,Gruppo Dimar,Ipermercato
+103,Piemonte,NO,Novara,Il Gigante,il-gigante,Gruppo Il Gigante,Ipermercato
+104,Piemonte,TO,Torino,Coop,coop,Nova Coop,Supermercato
+105,Piemonte,TO,Torino,Carrefour Iper,carrefour-iper,Carrefour Italia,Ipermercato
+106,Piemonte,TO,Torino,PrestoFresco,prestofresco,Gruppo PrestoFresco,Supermercato
+107,Piemonte,TO,Torino,In's Mercato,ins-mercato,Gruppo Pam,Discount
+108,Piemonte,VB,Verbania,Tigros,tigros,Tigros S.p.A.,Supermercato
+109,Piemonte,VC,Vercelli,Eurospin,eurospin,Eurospin Italia,Hard Discount
+110,Puglia,BA,Bari,Dok,dok,Gruppo Megamark,Supermercato
+111,Puglia,BA,Bari,Famila Superstore,famila-superstore,Gruppo Megamark,Supermercato
+112,Puglia,BA,Bari,Ipercoop,ipercoop,Coop Alleanza 3.0,Ipermercato
+113,Puglia,BA,Bari,Despar / Interspar,despar---interspar,Maiora,Ipermercato
+114,Puglia,BA,Bari,Primo Prezzo,primo-prezzo,Gruppo Apulia Distribuzione,Discount
+115,Puglia,BA,Bari,Eurospin,eurospin,Eurospin Italia,Hard Discount
+116,Puglia,BA,Bari,Lidl,lidl,Lidl Italia,Discount
+117,Puglia,BA,Altamura,Conad,conad,Conad Adriatico,Supermercato
+118,Puglia,BT,Barletta,Rossotono,rossotono,Apulia Distribuzione,Supermercato
+119,Puglia,BT,Andria,MD,md,MD S.p.A.,Discount
+120,Puglia,BR,Brindisi,Ipercoop,ipercoop,Coop Alleanza 3.0,Ipermercato
+121,Puglia,FG,Foggia,La Prima,la-prima,Gruppo La Prima,Supermercato
+122,Puglia,LE,Lecce,Spazio Conad,spazio-conad,Conad Adriatico,Ipermercato
+123,Puglia,TA,Taranto,Famila,famila,Gruppo Megamark,Supermercato
+124,Sardegna,CA,Cagliari,Conad Superstore,conad-superstore,Conad Nord Ovest,Supermercato
+125,Sardegna,CA,Cagliari,SuperPan,superpan,Gruppo Superemme,Supermercato
+126,Sardegna,CA,Quartucciu,Spazio Conad,spazio-conad,Conad Nord Ovest,Ipermercato
+127,Sardegna,NU,Nuoro,Non Solo Food / Crai,non-solo-food---crai,F.lli Ibba,Supermercato
+128,Sardegna,OR,Oristano,Eurospin,eurospin,Eurospin Italia,Hard Discount
+129,Sardegna,SS,Sassari,IperPan,iperpan,Gruppo Superemme,Ipermercato
+130,Sardegna,SU,Carbonia,MD,md,MD S.p.A.,Discount
+131,Sicilia,AG,Agrigento,Paghi Poco,paghi-poco,Rocchetta S.r.l.,Supermercato
+132,Sicilia,CL,Caltanissetta,Decò,decò,Gruppo Arena,Supermercato
+133,Sicilia,CT,Catania,Spazio Conad,spazio-conad,PAC 2000A Conad,Ipermercato
+134,Sicilia,CT,Catania,SuperConveniente,superconveniente,Gruppo Arena,Supermercato
+135,Sicilia,EN,Enna,Eurospin,eurospin,Eurospin Italia,Hard Discount
+136,Sicilia,ME,Messina,Ipercoop,ipercoop,Coop Alleanza 3.0,Ipermercato
+137,Sicilia,PA,Palermo,Conad,conad,PAC 2000A Conad,Supermercato
+138,Sicilia,PA,Palermo,Ard Discount,ard-discount,Ergo / Gruppo Arena,Hard Discount
+139,Sicilia,RG,Ragusa,Il Centesimo,il-centesimo,CDS S.p.A.,Supermercato
+140,Sicilia,SR,Siracusa,Famila,famila,CDS S.p.A.,Supermercato
+141,Sicilia,TP,Trapani,Lidl,lidl,Lidl Italia,Discount
+142,Toscana,AR,Arezzo,Ipercoop,ipercoop,Unicoop Firenze,Ipermercato
+143,Toscana,FI,Firenze,Coop.fi,coop.fi,Unicoop Firenze,Supermercato
+144,Toscana,FI,Firenze,Esselunga,esselunga,Esselunga S.p.A.,Supermercato
+145,Toscana,FI,Sesto Fiorentino,Ipercoop,ipercoop,Unicoop Firenze,Ipermercato
+146,Toscana,GR,Grosseto,Conad,conad,Conad Nord Ovest,Supermercato
+147,Toscana,LI,Livorno,Penny Market,penny-market,REWE Group,Discount
+148,Toscana,LU,Lucca,Esselunga,esselunga,Esselunga S.p.A.,Supermercato
+149,Toscana,MS,Massa,Carrefour Market,carrefour-market,Carrefour Italia,Supermercato
+150,Toscana,PI,Pisa,Pam,pam,Gruppo Pam,Supermercato
+151,Toscana,PT,Pistoia,Eurospin,eurospin,Eurospin Italia,Hard Discount
+152,Toscana,PO,Prato,Lidl,lidl,Lidl Italia,Discount
+153,Toscana,SI,Siena,Coop.fi,coop.fi,Unicoop Firenze,Supermercato
+154,Trentino-Alto Adige,BZ,Bolzano,Interspar,interspar,Aspiag Service,Ipermercato
+155,Trentino-Alto Adige,BZ,Bolzano,MPreis,mpreis,MPreis Italia,Supermercato
+156,Trentino-Alto Adige,TN,Trento,Poli,poli,Gruppo Poli,Supermercato
+157,Trentino-Alto Adige,TN,Trento,IperPoli,iperpoli,Gruppo Poli,Ipermercato
+158,Trentino-Alto Adige,TN,Rovereto,Aldi,aldi,Aldi Italia,Discount
+159,Umbria,PG,Perugia,Conad,conad,PAC 2000A Conad,Supermercato
+160,Umbria,PG,Collestrada,Ipercoop,ipercoop,Coop Centro Italia,Ipermercato
+161,Umbria,PG,Foligno,Gala,gala,Gruppo L'Abbondanza,Supermercato
+162,Umbria,TR,Terni,Spazio Conad,spazio-conad,PAC 2000A Conad,Ipermercato
+163,Umbria,TR,Terni,Eurospin,eurospin,Eurospin Italia,Hard Discount
+164,Valle d'Aosta,AO,Aosta,Conad,conad,Conad Nord Ovest,Supermercato
+165,Valle d'Aosta,AO,Sarre,Ipercoop,ipercoop,Nova Coop,Ipermercato
+166,Valle d'Aosta,AO,Quart,Gros Cidac,gros-cidac,Cidac S.r.l.,Ipermercato
+167,Valle d'Aosta,AO,Aosta,Lidl,lidl,Lidl Italia,Discount
+168,Veneto,BL,Belluno,Kanguro,kanguro,Supermercati Kanguro,Supermercato
+169,Veneto,PD,Padova,Alì / Alìper,alì---alìper,Alì S.p.A.,Supermercato
+170,Veneto,PD,Padova,Interspar,interspar,Aspiag Service,Ipermercato
+171,Veneto,RO,Rovigo,Iper Tosano,iper-tosano,Supermercati Tosano,Ipermercato
+172,Veneto,TV,Treviso,Maxì,maxì,Gruppo Vega,Supermercato
+173,Veneto,VE,Venezia / Mestre,Panorama,panorama,Gruppo Pam,Ipermercato
+174,Veneto,VE,Venezia,Prix Quality,prix-quality,Prix Quality S.p.A.,Hard Discount
+175,Veneto,VR,Verona,Esselunga,esselunga,Esselunga S.p.A.,Supermercato
+176,Veneto,VR,San Martino Buon Albergo,Iper Tosano,iper-tosano,Supermercati Tosano,Ipermercato
+177,Veneto,VR,Verona,Eurospin,eurospin,Eurospin Italia,Hard Discount
+178,Veneto,VI,Vicenza,Emisfero,emisfero,Gruppo Unicomm,Ipermercato
+179,Veneto,VI,Vicenza,Famila,famila,Gruppo Unicomm,Supermercato

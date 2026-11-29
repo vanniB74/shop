@@ -1,0 +1,6 @@
+{
+  "name": "Carrello Giusto",
+  "description": "Metamotore di volantini GDO Italia per confrontare la lista della spesa tra supermercati, sconti, sostituzioni e costo carburante. Sviluppato da Giovanni Burdi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

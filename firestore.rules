@@ -1,0 +1,265 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Global Safety Net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // Core Primitives
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isAdmin() {
+      return isSignedIn() && (
+        (request.auth.token.email == 'gianniburdi@gmail.com' && request.auth.token.email_verified == true) ||
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid))
+      );
+    }
+
+    // Entity Validators
+    function isValidUserProfile(data) {
+      return data.userId is string && data.userId.size() >= 1 && data.userId.size() <= 128 &&
+             data.displayName is string && data.displayName.size() >= 1 && data.displayName.size() <= 80 &&
+             (!('email' in data) || (data.email is string && data.email.size() <= 120)) &&
+             data.homeAddress is string && data.homeAddress.size() >= 1 && data.homeAddress.size() <= 160 &&
+             data.radiusKm is int && data.radiusKm in [10, 15, 20, 30] &&
+             (data.fuelConsumptionLPer100Km is number) &&
+             data.fuelConsumptionLPer100Km >= 1.0 && data.fuelConsumptionLPer100Km <= 30.0 &&
+             (data.fuelPricePerLiter is number) &&
+             data.fuelPricePerLiter >= 0.5 && data.fuelPricePerLiter <= 5.0 &&
+             data.planBEnabled is bool &&
+             data.subscriptionTier is string &&
+             data.subscriptionTier in ['FREE_TRIAL', 'PRO_MENSILE', 'PRO_ANNUALE'];
+    }
+
+    function isValidShoppingItem(data) {
+      return data.userId is string && data.userId.size() >= 1 && data.userId.size() <= 128 &&
+             data.productName is string && data.productName.size() >= 1 && data.productName.size() <= 100 &&
+             data.category is string && data.category.size() >= 1 && data.category.size() <= 60 &&
+             (data.quantity is number) && data.quantity > 0 && data.quantity <= 999 &&
+             data.unit is string && data.unit.size() >= 1 && data.unit.size() <= 30 &&
+             (!('preferredBrand' in data) || (data.preferredBrand is string && data.preferredBrand.size() <= 80)) &&
+             (data.planBEstimatedPrice is number) && data.planBEstimatedPrice >= 0 && data.planBEstimatedPrice <= 500 &&
+             data.checked is bool;
+    }
+
+    function isValidBrandDecision(data) {
+      return data.userId is string && data.userId.size() >= 1 && data.userId.size() <= 128 &&
+             data.itemKey is string && data.itemKey.size() >= 1 && data.itemKey.size() <= 120 &&
+             data.brand is string && data.brand.size() >= 1 && data.brand.size() <= 80 &&
+             data.chainSlug is string && data.chainSlug.size() >= 1 && data.chainSlug.size() <= 60 &&
+             data.decisionType is string && data.decisionType in ['BRAND_CHOICE', 'SUBSTITUTION'] &&
+             (!('originalBrand' in data) || (data.originalBrand is string && data.originalBrand.size() <= 80)) &&
+             data.approved is bool;
+    }
+
+    function isValidFlyerOffer(data) {
+      return data.userId is string && data.userId.size() >= 1 && data.userId.size() <= 128 &&
+             data.chainSlug is string && data.chainSlug.size() >= 1 && data.chainSlug.size() <= 60 &&
+             data.chainName is string && data.chainName.size() >= 1 && data.chainName.size() <= 80 &&
+             data.storeArea is string && data.storeArea.size() >= 1 && data.storeArea.size() <= 100 &&
+             data.productName is string && data.productName.size() >= 1 && data.productName.size() <= 120 &&
+             data.brand is string && data.brand.size() >= 1 && data.brand.size() <= 80 &&
+             data.category is string && data.category.size() >= 1 && data.category.size() <= 60 &&
+             data.format is string && data.format.size() >= 1 && data.format.size() <= 60 &&
+             data.unit is string && data.unit.size() >= 1 && data.unit.size() <= 30 &&
+             (data.price is number) && data.price >= 0 && data.price <= 2000 &&
+             (data.unitPrice is number) && data.unitPrice >= 0 && data.unitPrice <= 5000 &&
+             data.startDate is string && data.startDate.size() >= 8 && data.startDate.size() <= 20 &&
+             data.endDate is string && data.endDate.size() >= 8 && data.endDate.size() <= 20 &&
+             (!('conditions' in data) || (data.conditions is string && data.conditions.size() <= 160)) &&
+             data.pageNumber is int && data.pageNumber >= 1 && data.pageNumber <= 200 &&
+             data.approvalStatus is string && data.approvalStatus in ['APPROVED', 'PENDING_REVIEW', 'REJECTED'] &&
+             data.demoData is bool &&
+             (!('demoSessionId' in data) || (data.demoSessionId is string && data.demoSessionId.size() <= 80));
+    }
+
+    function isValidGuardianReport(data) {
+      return data.userId is string && data.userId.size() >= 1 && data.userId.size() <= 128 &&
+             data.code is string && data.code.size() >= 2 && data.code.size() <= 16 &&
+             data.name is string && data.name.size() >= 2 && data.name.size() <= 100 &&
+             data.severity is string && data.severity in ['BLOCCANTE', 'AVVISO', 'INFORMATIVO'] &&
+             data.triggerDesc is string && data.triggerDesc.size() >= 1 && data.triggerDesc.size() <= 500 &&
+             data.contextDesc is string && data.contextDesc.size() >= 1 && data.contextDesc.size() <= 300 &&
+             data.evidence is string && data.evidence.size() >= 1 && data.evidence.size() <= 1000 &&
+             data.aiDiagnosis is string && data.aiDiagnosis.size() >= 1 && data.aiDiagnosis.size() <= 1000 &&
+             data.perfectFix is string && data.perfectFix.size() >= 1 && data.perfectFix.size() <= 1000 &&
+             data.confidence is int && data.confidence >= 0 && data.confidence <= 100 &&
+             data.status is string && data.status in ['NUOVO', 'IN_REVISIONE', 'RISOLTO', 'IGNORATO'] &&
+             data.occurrences is int && data.occurrences >= 1 && data.occurrences <= 9999 &&
+             data.chainName is string && data.chainName.size() >= 1 && data.chainName.size() <= 80 &&
+             (!('masterNote' in data) || (data.masterNote is string && data.masterNote.size() <= 500)) &&
+             (!('demoSessionId' in data) || (data.demoSessionId is string && data.demoSessionId.size() <= 80));
+    }
+
+    match /admins/{adminId} {
+      allow get: if isOwner(adminId) && isValidId(adminId);
+      allow list, write: if false;
+    }
+
+    match /users/{userId} {
+      allow get: if isOwner(userId) && isValidId(userId);
+      allow list: if false;
+
+      allow create: if isOwner(userId) &&
+                       isValidId(userId) &&
+                       incoming().userId == request.auth.uid &&
+                       incoming().keys().hasAll(['userId', 'displayName', 'homeAddress', 'radiusKm', 'fuelConsumptionLPer100Km', 'fuelPricePerLiter', 'planBEnabled', 'subscriptionTier', 'createdAt', 'updatedAt']) &&
+                       incoming().keys().hasOnly(['userId', 'displayName', 'email', 'homeAddress', 'radiusKm', 'fuelConsumptionLPer100Km', 'fuelPricePerLiter', 'planBEnabled', 'subscriptionTier', 'createdAt', 'updatedAt']) &&
+                       incoming().createdAt is timestamp && incoming().createdAt <= request.time &&
+                       incoming().updatedAt is timestamp && incoming().updatedAt <= request.time &&
+                       isValidUserProfile(incoming());
+
+      allow update: if isOwner(userId) &&
+                       isValidId(userId) &&
+                       isValidUserProfile(incoming()) &&
+                       incoming().userId == existing().userId &&
+                       incoming().createdAt == existing().createdAt &&
+                       incoming().updatedAt is timestamp && incoming().updatedAt <= request.time &&
+                       incoming().diff(existing()).affectedKeys().hasOnly(['displayName', 'email', 'homeAddress', 'radiusKm', 'fuelConsumptionLPer100Km', 'fuelPricePerLiter', 'planBEnabled', 'subscriptionTier', 'updatedAt']);
+
+      allow delete: if isOwner(userId) && isValidId(userId);
+
+      match /shopping_items/{itemId} {
+        allow get: if isOwner(userId) && isValidId(itemId);
+        allow list: if isOwner(userId);
+
+        allow create: if isOwner(userId) &&
+                         isValidId(itemId) &&
+                         incoming().userId == request.auth.uid &&
+                         incoming().keys().hasAll(['userId', 'productName', 'category', 'quantity', 'unit', 'planBEstimatedPrice', 'checked', 'createdAt', 'updatedAt']) &&
+                         incoming().keys().hasOnly(['userId', 'productName', 'category', 'quantity', 'unit', 'preferredBrand', 'planBEstimatedPrice', 'checked', 'createdAt', 'updatedAt']) &&
+                         incoming().createdAt is timestamp && incoming().createdAt <= request.time &&
+                         incoming().updatedAt is timestamp && incoming().updatedAt <= request.time &&
+                         isValidShoppingItem(incoming());
+
+        allow update: if isOwner(userId) &&
+                         isValidId(itemId) &&
+                         isValidShoppingItem(incoming()) &&
+                         incoming().userId == existing().userId &&
+                         incoming().createdAt == existing().createdAt &&
+                         incoming().updatedAt is timestamp && incoming().updatedAt <= request.time &&
+                         incoming().diff(existing()).affectedKeys().hasOnly(['productName', 'category', 'quantity', 'unit', 'preferredBrand', 'planBEstimatedPrice', 'checked', 'updatedAt']);
+
+        allow delete: if isOwner(userId) && isValidId(itemId);
+      }
+
+      match /brand_decisions/{decisionId} {
+        allow get: if isOwner(userId) && isValidId(decisionId);
+        allow list: if isOwner(userId);
+
+        allow create: if isOwner(userId) &&
+                         isValidId(decisionId) &&
+                         incoming().userId == request.auth.uid &&
+                         incoming().keys().hasAll(['userId', 'itemKey', 'brand', 'chainSlug', 'decisionType', 'approved', 'createdAt', 'updatedAt']) &&
+                         incoming().keys().hasOnly(['userId', 'itemKey', 'brand', 'chainSlug', 'decisionType', 'originalBrand', 'approved', 'createdAt', 'updatedAt']) &&
+                         incoming().createdAt is timestamp && incoming().createdAt <= request.time &&
+                         incoming().updatedAt is timestamp && incoming().updatedAt <= request.time &&
+                         isValidBrandDecision(incoming());
+
+        allow update: if isOwner(userId) &&
+                         isValidId(decisionId) &&
+                         isValidBrandDecision(incoming()) &&
+                         incoming().userId == existing().userId &&
+                         incoming().createdAt == existing().createdAt &&
+                         incoming().updatedAt is timestamp && incoming().updatedAt <= request.time &&
+                         incoming().diff(existing()).affectedKeys().hasOnly(['approved', 'decisionType', 'originalBrand', 'updatedAt']);
+
+        allow delete: if isOwner(userId) && isValidId(decisionId);
+      }
+
+      match /workspace_flyers/{offerId} {
+        allow get: if isOwner(userId) && isValidId(offerId);
+        allow list: if isOwner(userId);
+
+        allow create: if isOwner(userId) &&
+                         isValidId(offerId) &&
+                         incoming().userId == request.auth.uid &&
+                         incoming().keys().hasAll(['userId', 'chainSlug', 'chainName', 'storeArea', 'productName', 'brand', 'category', 'format', 'unit', 'price', 'unitPrice', 'startDate', 'endDate', 'pageNumber', 'approvalStatus', 'demoData', 'createdAt', 'updatedAt']) &&
+                         incoming().keys().hasOnly(['userId', 'chainSlug', 'chainName', 'storeArea', 'productName', 'brand', 'category', 'format', 'unit', 'price', 'unitPrice', 'startDate', 'endDate', 'conditions', 'pageNumber', 'approvalStatus', 'demoData', 'demoSessionId', 'createdAt', 'updatedAt']) &&
+                         incoming().createdAt is timestamp && incoming().createdAt <= request.time &&
+                         incoming().updatedAt is timestamp && incoming().updatedAt <= request.time &&
+                         isValidFlyerOffer(incoming());
+
+        allow update: if isOwner(userId) &&
+                         isValidId(offerId) &&
+                         isValidFlyerOffer(incoming()) &&
+                         incoming().userId == existing().userId &&
+                         incoming().createdAt == existing().createdAt &&
+                         incoming().updatedAt is timestamp && incoming().updatedAt <= request.time &&
+                         incoming().diff(existing()).affectedKeys().hasOnly(['productName', 'brand', 'category', 'format', 'unit', 'price', 'unitPrice', 'startDate', 'endDate', 'conditions', 'pageNumber', 'approvalStatus', 'updatedAt']);
+
+        allow delete: if isOwner(userId) && isValidId(offerId);
+      }
+
+      match /guardian_reports/{reportId} {
+        allow get: if isOwner(userId) && isValidId(reportId);
+        allow list: if isOwner(userId);
+
+        allow create: if isOwner(userId) &&
+                         isValidId(reportId) &&
+                         incoming().userId == request.auth.uid &&
+                         incoming().keys().hasAll(['userId', 'code', 'name', 'severity', 'triggerDesc', 'contextDesc', 'evidence', 'aiDiagnosis', 'perfectFix', 'confidence', 'status', 'occurrences', 'chainName', 'createdAt', 'updatedAt']) &&
+                         incoming().keys().hasOnly(['userId', 'code', 'name', 'severity', 'triggerDesc', 'contextDesc', 'evidence', 'aiDiagnosis', 'perfectFix', 'confidence', 'status', 'occurrences', 'chainName', 'masterNote', 'demoSessionId', 'createdAt', 'updatedAt']) &&
+                         incoming().createdAt is timestamp && incoming().createdAt <= request.time &&
+                         incoming().updatedAt is timestamp && incoming().updatedAt <= request.time &&
+                         isValidGuardianReport(incoming());
+
+        allow update: if isOwner(userId) &&
+                         isValidId(reportId) &&
+                         isValidGuardianReport(incoming()) &&
+                         incoming().userId == existing().userId &&
+                         incoming().createdAt == existing().createdAt &&
+                         incoming().updatedAt is timestamp && incoming().updatedAt <= request.time &&
+                         incoming().diff(existing()).affectedKeys().hasOnly(['aiDiagnosis', 'perfectFix', 'confidence', 'status', 'occurrences', 'masterNote', 'updatedAt']);
+
+        allow delete: if isOwner(userId) && isValidId(reportId);
+      }
+    }
+
+    match /published_flyers/{offerId} {
+      allow get: if isSignedIn() && isValidId(offerId) && (existing().approvalStatus == 'APPROVED' || isAdmin());
+      allow list: if isSignedIn() && (resource.data.approvalStatus == 'APPROVED' || isAdmin());
+
+      allow create: if isAdmin() &&
+                       isValidId(offerId) &&
+                       incoming().userId == request.auth.uid &&
+                       incoming().demoData == false &&
+                       incoming().keys().hasAll(['userId', 'chainSlug', 'chainName', 'storeArea', 'productName', 'brand', 'category', 'format', 'unit', 'price', 'unitPrice', 'startDate', 'endDate', 'pageNumber', 'approvalStatus', 'demoData', 'createdAt', 'updatedAt']) &&
+                       incoming().keys().hasOnly(['userId', 'chainSlug', 'chainName', 'storeArea', 'productName', 'brand', 'category', 'format', 'unit', 'price', 'unitPrice', 'startDate', 'endDate', 'conditions', 'pageNumber', 'approvalStatus', 'demoData', 'createdAt', 'updatedAt']) &&
+                       incoming().createdAt is timestamp && incoming().createdAt <= request.time &&
+                       incoming().updatedAt is timestamp && incoming().updatedAt <= request.time &&
+                       isValidFlyerOffer(incoming());
+
+      allow update: if isAdmin() &&
+                       isValidId(offerId) &&
+                       incoming().demoData == false &&
+                       isValidFlyerOffer(incoming()) &&
+                       incoming().userId == existing().userId &&
+                       incoming().createdAt == existing().createdAt &&
+                       incoming().updatedAt is timestamp && incoming().updatedAt <= request.time &&
+                       incoming().diff(existing()).affectedKeys().hasOnly(['productName', 'brand', 'category', 'format', 'unit', 'price', 'unitPrice', 'startDate', 'endDate', 'conditions', 'pageNumber', 'approvalStatus', 'updatedAt']);
+
+      allow delete: if isAdmin() && isValidId(offerId);
+    }
+  }
+}

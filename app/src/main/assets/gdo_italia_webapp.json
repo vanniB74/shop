@@ -1,0 +1,1805 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "country": "IT",
+    "total_records": 179,
+    "formats": [
+      "Supermercato",
+      "Ipermercato",
+      "Discount",
+      "Hard Discount"
+    ]
+  },
+  "data": [
+    {
+      "regione": "Abruzzo",
+      "provincia": "AQ",
+      "citta": "L'Aquila",
+      "insegna": "Conad",
+      "gruppo": "Conad Adriatico",
+      "formato": "Supermercato",
+      "id": 1,
+      "slug_insegna": "conad"
+    },
+    {
+      "regione": "Abruzzo",
+      "provincia": "AQ",
+      "citta": "L'Aquila",
+      "insegna": "Carrefour Express",
+      "gruppo": "Carrefour Italia",
+      "formato": "Supermercato",
+      "id": 2,
+      "slug_insegna": "carrefour-express"
+    },
+    {
+      "regione": "Abruzzo",
+      "provincia": "AQ",
+      "citta": "Avezzano",
+      "insegna": "Oasi",
+      "gruppo": "Gruppo Gabrielli",
+      "formato": "Ipermercato",
+      "id": 3,
+      "slug_insegna": "oasi"
+    },
+    {
+      "regione": "Abruzzo",
+      "provincia": "AQ",
+      "citta": "Sulmona",
+      "insegna": "Eurospin",
+      "gruppo": "Eurospin Italia",
+      "formato": "Hard Discount",
+      "id": 4,
+      "slug_insegna": "eurospin"
+    },
+    {
+      "regione": "Abruzzo",
+      "provincia": "CH",
+      "citta": "Chieti",
+      "insegna": "Tigre",
+      "gruppo": "Gruppo Gabrielli",
+      "formato": "Supermercato",
+      "id": 5,
+      "slug_insegna": "tigre"
+    },
+    {
+      "regione": "Abruzzo",
+      "provincia": "CH",
+      "citta": "Lanciano",
+      "insegna": "Lidl",
+      "gruppo": "Lidl Italia",
+      "formato": "Discount",
+      "id": 6,
+      "slug_insegna": "lidl"
+    },
+    {
+      "regione": "Abruzzo",
+      "provincia": "CH",
+      "citta": "Vasto",
+      "insegna": "MD",
+      "gruppo": "MD S.p.A.",
+      "formato": "Discount",
+      "id": 7,
+      "slug_insegna": "md"
+    },
+    {
+      "regione": "Abruzzo",
+      "provincia": "PE",
+      "citta": "Pescara",
+      "insegna": "Spazio Conad",
+      "gruppo": "Conad Adriatico",
+      "formato": "Ipermercato",
+      "id": 8,
+      "slug_insegna": "spazio-conad"
+    },
+    {
+      "regione": "Abruzzo",
+      "provincia": "PE",
+      "citta": "Pescara",
+      "insegna": "Coal",
+      "gruppo": "Coal",
+      "formato": "Supermercato",
+      "id": 9,
+      "slug_insegna": "coal"
+    },
+    {
+      "regione": "Abruzzo",
+      "provincia": "PE",
+      "citta": "Montesilvano",
+      "insegna": "Todis",
+      "gruppo": "PAC 2000A Conad",
+      "formato": "Discount",
+      "id": 10,
+      "slug_insegna": "todis"
+    },
+    {
+      "regione": "Abruzzo",
+      "provincia": "TE",
+      "citta": "Teramo",
+      "insegna": "Oasi",
+      "gruppo": "Gruppo Gabrielli",
+      "formato": "Ipermercato",
+      "id": 11,
+      "slug_insegna": "oasi"
+    },
+    {
+      "regione": "Abruzzo",
+      "provincia": "TE",
+      "citta": "Giulianova",
+      "insegna": "Eurospin",
+      "gruppo": "Eurospin Italia",
+      "formato": "Hard Discount",
+      "id": 12,
+      "slug_insegna": "eurospin"
+    },
+    {
+      "regione": "Basilicata",
+      "provincia": "MT",
+      "citta": "Matera",
+      "insegna": "Dok",
+      "gruppo": "Gruppo Megamark",
+      "formato": "Supermercato",
+      "id": 13,
+      "slug_insegna": "dok"
+    },
+    {
+      "regione": "Basilicata",
+      "provincia": "MT",
+      "citta": "Matera",
+      "insegna": "Famila",
+      "gruppo": "Gruppo Megamark",
+      "formato": "Supermercato",
+      "id": 14,
+      "slug_insegna": "famila"
+    },
+    {
+      "regione": "Basilicata",
+      "provincia": "MT",
+      "citta": "Policoro",
+      "insegna": "Eurospin",
+      "gruppo": "Eurospin Italia",
+      "formato": "Hard Discount",
+      "id": 15,
+      "slug_insegna": "eurospin"
+    },
+    {
+      "regione": "Basilicata",
+      "provincia": "PZ",
+      "citta": "Potenza",
+      "insegna": "IperFuturo",
+      "gruppo": "Gruppo Arena / VéGé",
+      "formato": "Ipermercato",
+      "id": 16,
+      "slug_insegna": "iperfuturo"
+    },
+    {
+      "regione": "Basilicata",
+      "provincia": "PZ",
+      "citta": "Potenza",
+      "insegna": "QuiConviene",
+      "gruppo": "Gruppo Rocchetta",
+      "formato": "Supermercato",
+      "id": 17,
+      "slug_insegna": "quiconviene"
+    },
+    {
+      "regione": "Basilicata",
+      "provincia": "PZ",
+      "citta": "Melfi",
+      "insegna": "MD",
+      "gruppo": "MD S.p.A.",
+      "formato": "Discount",
+      "id": 18,
+      "slug_insegna": "md"
+    },
+    {
+      "regione": "Calabria",
+      "provincia": "CS",
+      "citta": "Cosenza",
+      "insegna": "Conad Superstore",
+      "gruppo": "PAC 2000A Conad",
+      "formato": "Supermercato",
+      "id": 19,
+      "slug_insegna": "conad-superstore"
+    },
+    {
+      "regione": "Calabria",
+      "provincia": "CS",
+      "citta": "Rende",
+      "insegna": "Ipercoop",
+      "gruppo": "Coop Alleanza 3.0",
+      "formato": "Ipermercato",
+      "id": 20,
+      "slug_insegna": "ipercoop"
+    },
+    {
+      "regione": "Calabria",
+      "provincia": "CZ",
+      "citta": "Catanzaro",
+      "insegna": "Decò",
+      "gruppo": "Gruppo Arena",
+      "formato": "Supermercato",
+      "id": 21,
+      "slug_insegna": "decò"
+    },
+    {
+      "regione": "Calabria",
+      "provincia": "CZ",
+      "citta": "Lamezia Terme",
+      "insegna": "Eurospin",
+      "gruppo": "Eurospin Italia",
+      "formato": "Hard Discount",
+      "id": 22,
+      "slug_insegna": "eurospin"
+    },
+    {
+      "regione": "Calabria",
+      "provincia": "KR",
+      "citta": "Crotone",
+      "insegna": "MD",
+      "gruppo": "MD S.p.A.",
+      "formato": "Discount",
+      "id": 23,
+      "slug_insegna": "md"
+    },
+    {
+      "regione": "Calabria",
+      "provincia": "RC",
+      "citta": "Reggio Calabria",
+      "insegna": "SuperConveniente",
+      "gruppo": "Gruppo Arena",
+      "formato": "Supermercato",
+      "id": 24,
+      "slug_insegna": "superconveniente"
+    },
+    {
+      "regione": "Calabria",
+      "provincia": "RC",
+      "citta": "Reggio Calabria",
+      "insegna": "Lidl",
+      "gruppo": "Lidl Italia",
+      "formato": "Discount",
+      "id": 25,
+      "slug_insegna": "lidl"
+    },
+    {
+      "regione": "Calabria",
+      "provincia": "VV",
+      "citta": "Vibo Valentia",
+      "insegna": "Despar",
+      "gruppo": "Maiora",
+      "formato": "Supermercato",
+      "id": 26,
+      "slug_insegna": "despar"
+    },
+    {
+      "regione": "Campania",
+      "provincia": "AV",
+      "citta": "Avellino",
+      "insegna": "Decò Maxistore",
+      "gruppo": "Multicedi",
+      "formato": "Supermercato",
+      "id": 27,
+      "slug_insegna": "decò-maxistore"
+    },
+    {
+      "regione": "Campania",
+      "provincia": "BN",
+      "citta": "Benevento",
+      "insegna": "Conad",
+      "gruppo": "PAC 2000A Conad",
+      "formato": "Supermercato",
+      "id": 28,
+      "slug_insegna": "conad"
+    },
+    {
+      "regione": "Campania",
+      "provincia": "CE",
+      "citta": "Caserta",
+      "insegna": "Ipercoop",
+      "gruppo": "Coop Alleanza 3.0",
+      "formato": "Ipermercato",
+      "id": 29,
+      "slug_insegna": "ipercoop"
+    },
+    {
+      "regione": "Campania",
+      "provincia": "CE",
+      "citta": "Aversa",
+      "insegna": "MD",
+      "gruppo": "MD S.p.A.",
+      "formato": "Discount",
+      "id": 30,
+      "slug_insegna": "md"
+    },
+    {
+      "regione": "Campania",
+      "provincia": "NA",
+      "citta": "Napoli",
+      "insegna": "Sole365",
+      "gruppo": "AP Commerciale / Megamark",
+      "formato": "Supermercato",
+      "id": 31,
+      "slug_insegna": "sole365"
+    },
+    {
+      "regione": "Campania",
+      "provincia": "NA",
+      "citta": "Napoli",
+      "insegna": "Superò",
+      "gruppo": "Gruppo Superò",
+      "formato": "Supermercato",
+      "id": 32,
+      "slug_insegna": "superò"
+    },
+    {
+      "regione": "Campania",
+      "provincia": "NA",
+      "citta": "Giugliano in Campania",
+      "insegna": "Spazio Conad",
+      "gruppo": "PAC 2000A Conad",
+      "formato": "Ipermercato",
+      "id": 33,
+      "slug_insegna": "spazio-conad"
+    },
+    {
+      "regione": "Campania",
+      "provincia": "NA",
+      "citta": "Pozzuoli",
+      "insegna": "Eurospin",
+      "gruppo": "Eurospin Italia",
+      "formato": "Hard Discount",
+      "id": 34,
+      "slug_insegna": "eurospin"
+    },
+    {
+      "regione": "Campania",
+      "provincia": "SA",
+      "citta": "Salerno",
+      "insegna": "Eté",
+      "gruppo": "Moderna 2020",
+      "formato": "Supermercato",
+      "id": 35,
+      "slug_insegna": "eté"
+    },
+    {
+      "regione": "Campania",
+      "provincia": "SA",
+      "citta": "Battipaglia",
+      "insegna": "Lidl",
+      "gruppo": "Lidl Italia",
+      "formato": "Discount",
+      "id": 36,
+      "slug_insegna": "lidl"
+    },
+    {
+      "regione": "Emilia-Romagna",
+      "provincia": "BO",
+      "citta": "Bologna",
+      "insegna": "Coop",
+      "gruppo": "Coop Alleanza 3.0",
+      "formato": "Supermercato",
+      "id": 37,
+      "slug_insegna": "coop"
+    },
+    {
+      "regione": "Emilia-Romagna",
+      "provincia": "BO",
+      "citta": "Bologna",
+      "insegna": "Esselunga",
+      "gruppo": "Esselunga S.p.A.",
+      "formato": "Supermercato",
+      "id": 38,
+      "slug_insegna": "esselunga"
+    },
+    {
+      "regione": "Emilia-Romagna",
+      "provincia": "BO",
+      "citta": "Casalecchio di Reno",
+      "insegna": "Ipercoop",
+      "gruppo": "Coop Alleanza 3.0",
+      "formato": "Ipermercato",
+      "id": 39,
+      "slug_insegna": "ipercoop"
+    },
+    {
+      "regione": "Emilia-Romagna",
+      "provincia": "FE",
+      "citta": "Ferrara",
+      "insegna": "Interspar",
+      "gruppo": "Aspiag Service",
+      "formato": "Ipermercato",
+      "id": 40,
+      "slug_insegna": "interspar"
+    },
+    {
+      "regione": "Emilia-Romagna",
+      "provincia": "FC",
+      "citta": "Forlì",
+      "insegna": "Conad",
+      "gruppo": "CIA Conad",
+      "formato": "Supermercato",
+      "id": 41,
+      "slug_insegna": "conad"
+    },
+    {
+      "regione": "Emilia-Romagna",
+      "provincia": "FC",
+      "citta": "Cesena",
+      "insegna": "Famila",
+      "gruppo": "Arca / Selex",
+      "formato": "Supermercato",
+      "id": 42,
+      "slug_insegna": "famila"
+    },
+    {
+      "regione": "Emilia-Romagna",
+      "provincia": "MO",
+      "citta": "Modena",
+      "insegna": "Spazio Conad",
+      "gruppo": "Conad Nord Ovest",
+      "formato": "Ipermercato",
+      "id": 43,
+      "slug_insegna": "spazio-conad"
+    },
+    {
+      "regione": "Emilia-Romagna",
+      "provincia": "MO",
+      "citta": "Carpi",
+      "insegna": "Aldi",
+      "gruppo": "Aldi Italia",
+      "formato": "Discount",
+      "id": 44,
+      "slug_insegna": "aldi"
+    },
+    {
+      "regione": "Emilia-Romagna",
+      "provincia": "PR",
+      "citta": "Parma",
+      "insegna": "Esselunga",
+      "gruppo": "Esselunga S.p.A.",
+      "formato": "Supermercato",
+      "id": 45,
+      "slug_insegna": "esselunga"
+    },
+    {
+      "regione": "Emilia-Romagna",
+      "provincia": "PC",
+      "citta": "Piacenza",
+      "insegna": "Galassia",
+      "gruppo": "Maxi Di / Selex",
+      "formato": "Ipermercato",
+      "id": 46,
+      "slug_insegna": "galassia"
+    },
+    {
+      "regione": "Emilia-Romagna",
+      "provincia": "RA",
+      "citta": "Ravenna",
+      "insegna": "Eurospin",
+      "gruppo": "Eurospin Italia",
+      "formato": "Hard Discount",
+      "id": 47,
+      "slug_insegna": "eurospin"
+    },
+    {
+      "regione": "Emilia-Romagna",
+      "provincia": "RE",
+      "citta": "Reggio Emilia",
+      "insegna": "Sigma",
+      "gruppo": "D.IT",
+      "formato": "Supermercato",
+      "id": 48,
+      "slug_insegna": "sigma"
+    },
+    {
+      "regione": "Emilia-Romagna",
+      "provincia": "RN",
+      "citta": "Rimini",
+      "insegna": "Lidl",
+      "gruppo": "Lidl Italia",
+      "formato": "Discount",
+      "id": 49,
+      "slug_insegna": "lidl"
+    },
+    {
+      "regione": "Friuli-Venezia Giulia",
+      "provincia": "GO",
+      "citta": "Gorizia",
+      "insegna": "Eurospar",
+      "gruppo": "Aspiag Service",
+      "formato": "Supermercato",
+      "id": 50,
+      "slug_insegna": "eurospar"
+    },
+    {
+      "regione": "Friuli-Venezia Giulia",
+      "provincia": "PN",
+      "citta": "Pordenone",
+      "insegna": "Ipercoop",
+      "gruppo": "Coop Alleanza 3.0",
+      "formato": "Ipermercato",
+      "id": 51,
+      "slug_insegna": "ipercoop"
+    },
+    {
+      "regione": "Friuli-Venezia Giulia",
+      "provincia": "TS",
+      "citta": "Trieste",
+      "insegna": "Despar",
+      "gruppo": "Aspiag Service",
+      "formato": "Supermercato",
+      "id": 52,
+      "slug_insegna": "despar"
+    },
+    {
+      "regione": "Friuli-Venezia Giulia",
+      "provincia": "TS",
+      "citta": "Trieste",
+      "insegna": "Pam",
+      "gruppo": "Gruppo Pam",
+      "formato": "Supermercato",
+      "id": 53,
+      "slug_insegna": "pam"
+    },
+    {
+      "regione": "Friuli-Venezia Giulia",
+      "provincia": "UD",
+      "citta": "Udine",
+      "insegna": "Interspar",
+      "gruppo": "Aspiag Service",
+      "formato": "Ipermercato",
+      "id": 54,
+      "slug_insegna": "interspar"
+    },
+    {
+      "regione": "Friuli-Venezia Giulia",
+      "provincia": "UD",
+      "citta": "Udine",
+      "insegna": "Aldi",
+      "gruppo": "Aldi Italia",
+      "formato": "Discount",
+      "id": 55,
+      "slug_insegna": "aldi"
+    },
+    {
+      "regione": "Lazio",
+      "provincia": "FR",
+      "citta": "Frosinone",
+      "insegna": "Conad",
+      "gruppo": "PAC 2000A Conad",
+      "formato": "Supermercato",
+      "id": 56,
+      "slug_insegna": "conad"
+    },
+    {
+      "regione": "Lazio",
+      "provincia": "LT",
+      "citta": "Latina",
+      "insegna": "Ipercoop",
+      "gruppo": "Unicoop Tirreno",
+      "formato": "Ipermercato",
+      "id": 57,
+      "slug_insegna": "ipercoop"
+    },
+    {
+      "regione": "Lazio",
+      "provincia": "RI",
+      "citta": "Rieti",
+      "insegna": "Tigre",
+      "gruppo": "Gruppo Gabrielli",
+      "formato": "Supermercato",
+      "id": 58,
+      "slug_insegna": "tigre"
+    },
+    {
+      "regione": "Lazio",
+      "provincia": "RM",
+      "citta": "Roma",
+      "insegna": "Pewex",
+      "gruppo": "Gruppo Gros",
+      "formato": "Supermercato",
+      "id": 59,
+      "slug_insegna": "pewex"
+    },
+    {
+      "regione": "Lazio",
+      "provincia": "RM",
+      "citta": "Roma",
+      "insegna": "CTS / Pim / Dem / IperTriscount",
+      "gruppo": "Gruppo Gros",
+      "formato": "Supermercato",
+      "id": 60,
+      "slug_insegna": "cts---pim---dem---ipertriscount"
+    },
+    {
+      "regione": "Lazio",
+      "provincia": "RM",
+      "citta": "Roma",
+      "insegna": "Carrefour Iper",
+      "gruppo": "Carrefour Italia",
+      "formato": "Ipermercato",
+      "id": 61,
+      "slug_insegna": "carrefour-iper"
+    },
+    {
+      "regione": "Lazio",
+      "provincia": "RM",
+      "citta": "Roma",
+      "insegna": "Esselunga",
+      "gruppo": "Esselunga S.p.A.",
+      "formato": "Supermercato",
+      "id": 62,
+      "slug_insegna": "esselunga"
+    },
+    {
+      "regione": "Lazio",
+      "provincia": "RM",
+      "citta": "Roma",
+      "insegna": "Todis",
+      "gruppo": "PAC 2000A Conad",
+      "formato": "Discount",
+      "id": 63,
+      "slug_insegna": "todis"
+    },
+    {
+      "regione": "Lazio",
+      "provincia": "RM",
+      "citta": "Roma",
+      "insegna": "Eurospin",
+      "gruppo": "Eurospin Italia",
+      "formato": "Hard Discount",
+      "id": 64,
+      "slug_insegna": "eurospin"
+    },
+    {
+      "regione": "Lazio",
+      "provincia": "RM",
+      "citta": "Guidonia Montecelio",
+      "insegna": "Lidl",
+      "gruppo": "Lidl Italia",
+      "formato": "Discount",
+      "id": 65,
+      "slug_insegna": "lidl"
+    },
+    {
+      "regione": "Lazio",
+      "provincia": "VT",
+      "citta": "Viterbo",
+      "insegna": "Coop",
+      "gruppo": "Unicoop Tirreno",
+      "formato": "Supermercato",
+      "id": 66,
+      "slug_insegna": "coop"
+    },
+    {
+      "regione": "Liguria",
+      "provincia": "GE",
+      "citta": "Genova",
+      "insegna": "Basko",
+      "gruppo": "Gruppo Sogegross",
+      "formato": "Supermercato",
+      "id": 67,
+      "slug_insegna": "basko"
+    },
+    {
+      "regione": "Liguria",
+      "provincia": "GE",
+      "citta": "Genova",
+      "insegna": "Ipercoop",
+      "gruppo": "Coop Liguria",
+      "formato": "Ipermercato",
+      "id": 68,
+      "slug_insegna": "ipercoop"
+    },
+    {
+      "regione": "Liguria",
+      "provincia": "GE",
+      "citta": "Genova",
+      "insegna": "Ekom",
+      "gruppo": "Gruppo Sogegross",
+      "formato": "Discount",
+      "id": 69,
+      "slug_insegna": "ekom"
+    },
+    {
+      "regione": "Liguria",
+      "provincia": "IM",
+      "citta": "Imperia",
+      "insegna": "Conad",
+      "gruppo": "Conad Nord Ovest",
+      "formato": "Supermercato",
+      "id": 70,
+      "slug_insegna": "conad"
+    },
+    {
+      "regione": "Liguria",
+      "provincia": "SP",
+      "citta": "La Spezia",
+      "insegna": "Esselunga",
+      "gruppo": "Esselunga S.p.A.",
+      "formato": "Supermercato",
+      "id": 71,
+      "slug_insegna": "esselunga"
+    },
+    {
+      "regione": "Liguria",
+      "provincia": "SV",
+      "citta": "Savona",
+      "insegna": "Eurospin",
+      "gruppo": "Eurospin Italia",
+      "formato": "Hard Discount",
+      "id": 72,
+      "slug_insegna": "eurospin"
+    },
+    {
+      "regione": "Lombardia",
+      "provincia": "BG",
+      "citta": "Bergamo",
+      "insegna": "Esselunga",
+      "gruppo": "Esselunga S.p.A.",
+      "formato": "Supermercato",
+      "id": 73,
+      "slug_insegna": "esselunga"
+    },
+    {
+      "regione": "Lombardia",
+      "provincia": "BG",
+      "citta": "Orio al Serio",
+      "insegna": "Iper La grande i",
+      "gruppo": "Gruppo Finiper",
+      "formato": "Ipermercato",
+      "id": 74,
+      "slug_insegna": "iper-la-grande-i"
+    },
+    {
+      "regione": "Lombardia",
+      "provincia": "BS",
+      "citta": "Brescia",
+      "insegna": "Italmark",
+      "gruppo": "Gruppo Italmark",
+      "formato": "Supermercato",
+      "id": 75,
+      "slug_insegna": "italmark"
+    },
+    {
+      "regione": "Lombardia",
+      "provincia": "CO",
+      "citta": "Como",
+      "insegna": "Bennet",
+      "gruppo": "Bennet S.p.A.",
+      "formato": "Ipermercato",
+      "id": 76,
+      "slug_insegna": "bennet"
+    },
+    {
+      "regione": "Lombardia",
+      "provincia": "CR",
+      "citta": "Cremona",
+      "insegna": "Ipercoop",
+      "gruppo": "Coop Lombardia",
+      "formato": "Ipermercato",
+      "id": 77,
+      "slug_insegna": "ipercoop"
+    },
+    {
+      "regione": "Lombardia",
+      "provincia": "LC",
+      "citta": "Lecco",
+      "insegna": "Iperal",
+      "gruppo": "Iperal Supermercati",
+      "formato": "Supermercato",
+      "id": 78,
+      "slug_insegna": "iperal"
+    },
+    {
+      "regione": "Lombardia",
+      "provincia": "LO",
+      "citta": "Lodi",
+      "insegna": "Il Gigante",
+      "gruppo": "Gruppo Il Gigante",
+      "formato": "Ipermercato",
+      "id": 79,
+      "slug_insegna": "il-gigante"
+    },
+    {
+      "regione": "Lombardia",
+      "provincia": "MN",
+      "citta": "Mantova",
+      "insegna": "Rossetto",
+      "gruppo": "Gruppo Rossetto",
+      "formato": "Supermercato",
+      "id": 80,
+      "slug_insegna": "rossetto"
+    },
+    {
+      "regione": "Lombardia",
+      "provincia": "MI",
+      "citta": "Milano",
+      "insegna": "Esselunga",
+      "gruppo": "Esselunga S.p.A.",
+      "formato": "Supermercato",
+      "id": 81,
+      "slug_insegna": "esselunga"
+    },
+    {
+      "regione": "Lombardia",
+      "provincia": "MI",
+      "citta": "Milano",
+      "insegna": "Unes / U2 Supermercato",
+      "gruppo": "Gruppo Finiper",
+      "formato": "Supermercato",
+      "id": 82,
+      "slug_insegna": "unes---u2-supermercato"
+    },
+    {
+      "regione": "Lombardia",
+      "provincia": "MI",
+      "citta": "Assago",
+      "insegna": "Carrefour Iper",
+      "gruppo": "Carrefour Italia",
+      "formato": "Ipermercato",
+      "id": 83,
+      "slug_insegna": "carrefour-iper"
+    },
+    {
+      "regione": "Lombardia",
+      "provincia": "MI",
+      "citta": "Milano",
+      "insegna": "Lidl",
+      "gruppo": "Lidl Italia",
+      "formato": "Discount",
+      "id": 84,
+      "slug_insegna": "lidl"
+    },
+    {
+      "regione": "Lombardia",
+      "provincia": "MI",
+      "citta": "Milano",
+      "insegna": "Aldi",
+      "gruppo": "Aldi Italia",
+      "formato": "Discount",
+      "id": 85,
+      "slug_insegna": "aldi"
+    },
+    {
+      "regione": "Lombardia",
+      "provincia": "MB",
+      "citta": "Monza",
+      "insegna": "Tigros",
+      "gruppo": "Tigros S.p.A.",
+      "formato": "Supermercato",
+      "id": 86,
+      "slug_insegna": "tigros"
+    },
+    {
+      "regione": "Lombardia",
+      "provincia": "PV",
+      "citta": "Pavia",
+      "insegna": "MD",
+      "gruppo": "MD S.p.A.",
+      "formato": "Discount",
+      "id": 87,
+      "slug_insegna": "md"
+    },
+    {
+      "regione": "Lombardia",
+      "provincia": "SO",
+      "citta": "Sondrio",
+      "insegna": "Iperal",
+      "gruppo": "Iperal Supermercati",
+      "formato": "Ipermercato",
+      "id": 88,
+      "slug_insegna": "iperal"
+    },
+    {
+      "regione": "Lombardia",
+      "provincia": "VA",
+      "citta": "Varese",
+      "insegna": "Tigros",
+      "gruppo": "Tigros S.p.A.",
+      "formato": "Supermercato",
+      "id": 89,
+      "slug_insegna": "tigros"
+    },
+    {
+      "regione": "Marche",
+      "provincia": "AN",
+      "citta": "Ancona",
+      "insegna": "Sì con Te",
+      "gruppo": "Ce.Di. Marche",
+      "formato": "Supermercato",
+      "id": 90,
+      "slug_insegna": "sì-con-te"
+    },
+    {
+      "regione": "Marche",
+      "provincia": "AN",
+      "citta": "Ancona",
+      "insegna": "Ipercoop",
+      "gruppo": "Coop Alleanza 3.0",
+      "formato": "Ipermercato",
+      "id": 91,
+      "slug_insegna": "ipercoop"
+    },
+    {
+      "regione": "Marche",
+      "provincia": "AP",
+      "citta": "Ascoli Piceno",
+      "insegna": "Oasi",
+      "gruppo": "Gruppo Gabrielli",
+      "formato": "Ipermercato",
+      "id": 92,
+      "slug_insegna": "oasi"
+    },
+    {
+      "regione": "Marche",
+      "provincia": "FM",
+      "citta": "Fermo",
+      "insegna": "Tigre",
+      "gruppo": "Gruppo Gabrielli",
+      "formato": "Supermercato",
+      "id": 93,
+      "slug_insegna": "tigre"
+    },
+    {
+      "regione": "Marche",
+      "provincia": "MC",
+      "citta": "Macerata",
+      "insegna": "Eurospin",
+      "gruppo": "Eurospin Italia",
+      "formato": "Hard Discount",
+      "id": 94,
+      "slug_insegna": "eurospin"
+    },
+    {
+      "regione": "Marche",
+      "provincia": "PU",
+      "citta": "Pesaro",
+      "insegna": "Conad",
+      "gruppo": "CIA Conad",
+      "formato": "Supermercato",
+      "id": 95,
+      "slug_insegna": "conad"
+    },
+    {
+      "regione": "Molise",
+      "provincia": "CB",
+      "citta": "Campobasso",
+      "insegna": "Spazio Conad",
+      "gruppo": "Conad Adriatico",
+      "formato": "Ipermercato",
+      "id": 96,
+      "slug_insegna": "spazio-conad"
+    },
+    {
+      "regione": "Molise",
+      "provincia": "CB",
+      "citta": "Termoli",
+      "insegna": "MD",
+      "gruppo": "MD S.p.A.",
+      "formato": "Discount",
+      "id": 97,
+      "slug_insegna": "md"
+    },
+    {
+      "regione": "Molise",
+      "provincia": "IS",
+      "citta": "Isernia",
+      "insegna": "Decò",
+      "gruppo": "Multicedi",
+      "formato": "Supermercato",
+      "id": 98,
+      "slug_insegna": "decò"
+    },
+    {
+      "regione": "Piemonte",
+      "provincia": "AL",
+      "citta": "Alessandria",
+      "insegna": "Bennet",
+      "gruppo": "Bennet S.p.A.",
+      "formato": "Ipermercato",
+      "id": 99,
+      "slug_insegna": "bennet"
+    },
+    {
+      "regione": "Piemonte",
+      "provincia": "AT",
+      "citta": "Asti",
+      "insegna": "Mercatò",
+      "gruppo": "Gruppo Dimar",
+      "formato": "Supermercato",
+      "id": 100,
+      "slug_insegna": "mercatò"
+    },
+    {
+      "regione": "Piemonte",
+      "provincia": "BI",
+      "citta": "Biella",
+      "insegna": "Esselunga",
+      "gruppo": "Esselunga S.p.A.",
+      "formato": "Supermercato",
+      "id": 101,
+      "slug_insegna": "esselunga"
+    },
+    {
+      "regione": "Piemonte",
+      "provincia": "CN",
+      "citta": "Cuneo",
+      "insegna": "Mercatò Big",
+      "gruppo": "Gruppo Dimar",
+      "formato": "Ipermercato",
+      "id": 102,
+      "slug_insegna": "mercatò-big"
+    },
+    {
+      "regione": "Piemonte",
+      "provincia": "NO",
+      "citta": "Novara",
+      "insegna": "Il Gigante",
+      "gruppo": "Gruppo Il Gigante",
+      "formato": "Ipermercato",
+      "id": 103,
+      "slug_insegna": "il-gigante"
+    },
+    {
+      "regione": "Piemonte",
+      "provincia": "TO",
+      "citta": "Torino",
+      "insegna": "Coop",
+      "gruppo": "Nova Coop",
+      "formato": "Supermercato",
+      "id": 104,
+      "slug_insegna": "coop"
+    },
+    {
+      "regione": "Piemonte",
+      "provincia": "TO",
+      "citta": "Torino",
+      "insegna": "Carrefour Iper",
+      "gruppo": "Carrefour Italia",
+      "formato": "Ipermercato",
+      "id": 105,
+      "slug_insegna": "carrefour-iper"
+    },
+    {
+      "regione": "Piemonte",
+      "provincia": "TO",
+      "citta": "Torino",
+      "insegna": "PrestoFresco",
+      "gruppo": "Gruppo PrestoFresco",
+      "formato": "Supermercato",
+      "id": 106,
+      "slug_insegna": "prestofresco"
+    },
+    {
+      "regione": "Piemonte",
+      "provincia": "TO",
+      "citta": "Torino",
+      "insegna": "In's Mercato",
+      "gruppo": "Gruppo Pam",
+      "formato": "Discount",
+      "id": 107,
+      "slug_insegna": "ins-mercato"
+    },
+    {
+      "regione": "Piemonte",
+      "provincia": "VB",
+      "citta": "Verbania",
+      "insegna": "Tigros",
+      "gruppo": "Tigros S.p.A.",
+      "formato": "Supermercato",
+      "id": 108,
+      "slug_insegna": "tigros"
+    },
+    {
+      "regione": "Piemonte",
+      "provincia": "VC",
+      "citta": "Vercelli",
+      "insegna": "Eurospin",
+      "gruppo": "Eurospin Italia",
+      "formato": "Hard Discount",
+      "id": 109,
+      "slug_insegna": "eurospin"
+    },
+    {
+      "regione": "Puglia",
+      "provincia": "BA",
+      "citta": "Bari",
+      "insegna": "Dok",
+      "gruppo": "Gruppo Megamark",
+      "formato": "Supermercato",
+      "id": 110,
+      "slug_insegna": "dok"
+    },
+    {
+      "regione": "Puglia",
+      "provincia": "BA",
+      "citta": "Bari",
+      "insegna": "Famila Superstore",
+      "gruppo": "Gruppo Megamark",
+      "formato": "Supermercato",
+      "id": 111,
+      "slug_insegna": "famila-superstore"
+    },
+    {
+      "regione": "Puglia",
+      "provincia": "BA",
+      "citta": "Bari",
+      "insegna": "Ipercoop",
+      "gruppo": "Coop Alleanza 3.0",
+      "formato": "Ipermercato",
+      "id": 112,
+      "slug_insegna": "ipercoop"
+    },
+    {
+      "regione": "Puglia",
+      "provincia": "BA",
+      "citta": "Bari",
+      "insegna": "Despar / Interspar",
+      "gruppo": "Maiora",
+      "formato": "Ipermercato",
+      "id": 113,
+      "slug_insegna": "despar---interspar"
+    },
+    {
+      "regione": "Puglia",
+      "provincia": "BA",
+      "citta": "Bari",
+      "insegna": "Primo Prezzo",
+      "gruppo": "Gruppo Apulia Distribuzione",
+      "formato": "Discount",
+      "id": 114,
+      "slug_insegna": "primo-prezzo"
+    },
+    {
+      "regione": "Puglia",
+      "provincia": "BA",
+      "citta": "Bari",
+      "insegna": "Eurospin",
+      "gruppo": "Eurospin Italia",
+      "formato": "Hard Discount",
+      "id": 115,
+      "slug_insegna": "eurospin"
+    },
+    {
+      "regione": "Puglia",
+      "provincia": "BA",
+      "citta": "Bari",
+      "insegna": "Lidl",
+      "gruppo": "Lidl Italia",
+      "formato": "Discount",
+      "id": 116,
+      "slug_insegna": "lidl"
+    },
+    {
+      "regione": "Puglia",
+      "provincia": "BA",
+      "citta": "Altamura",
+      "insegna": "Conad",
+      "gruppo": "Conad Adriatico",
+      "formato": "Supermercato",
+      "id": 117,
+      "slug_insegna": "conad"
+    },
+    {
+      "regione": "Puglia",
+      "provincia": "BT",
+      "citta": "Barletta",
+      "insegna": "Rossotono",
+      "gruppo": "Apulia Distribuzione",
+      "formato": "Supermercato",
+      "id": 118,
+      "slug_insegna": "rossotono"
+    },
+    {
+      "regione": "Puglia",
+      "provincia": "BT",
+      "citta": "Andria",
+      "insegna": "MD",
+      "gruppo": "MD S.p.A.",
+      "formato": "Discount",
+      "id": 119,
+      "slug_insegna": "md"
+    },
+    {
+      "regione": "Puglia",
+      "provincia": "BR",
+      "citta": "Brindisi",
+      "insegna": "Ipercoop",
+      "gruppo": "Coop Alleanza 3.0",
+      "formato": "Ipermercato",
+      "id": 120,
+      "slug_insegna": "ipercoop"
+    },
+    {
+      "regione": "Puglia",
+      "provincia": "FG",
+      "citta": "Foggia",
+      "insegna": "La Prima",
+      "gruppo": "Gruppo La Prima",
+      "formato": "Supermercato",
+      "id": 121,
+      "slug_insegna": "la-prima"
+    },
+    {
+      "regione": "Puglia",
+      "provincia": "LE",
+      "citta": "Lecce",
+      "insegna": "Spazio Conad",
+      "gruppo": "Conad Adriatico",
+      "formato": "Ipermercato",
+      "id": 122,
+      "slug_insegna": "spazio-conad"
+    },
+    {
+      "regione": "Puglia",
+      "provincia": "TA",
+      "citta": "Taranto",
+      "insegna": "Famila",
+      "gruppo": "Gruppo Megamark",
+      "formato": "Supermercato",
+      "id": 123,
+      "slug_insegna": "famila"
+    },
+    {
+      "regione": "Sardegna",
+      "provincia": "CA",
+      "citta": "Cagliari",
+      "insegna": "Conad Superstore",
+      "gruppo": "Conad Nord Ovest",
+      "formato": "Supermercato",
+      "id": 124,
+      "slug_insegna": "conad-superstore"
+    },
+    {
+      "regione": "Sardegna",
+      "provincia": "CA",
+      "citta": "Cagliari",
+      "insegna": "SuperPan",
+      "gruppo": "Gruppo Superemme",
+      "formato": "Supermercato",
+      "id": 125,
+      "slug_insegna": "superpan"
+    },
+    {
+      "regione": "Sardegna",
+      "provincia": "CA",
+      "citta": "Quartucciu",
+      "insegna": "Spazio Conad",
+      "gruppo": "Conad Nord Ovest",
+      "formato": "Ipermercato",
+      "id": 126,
+      "slug_insegna": "spazio-conad"
+    },
+    {
+      "regione": "Sardegna",
+      "provincia": "NU",
+      "citta": "Nuoro",
+      "insegna": "Non Solo Food / Crai",
+      "gruppo": "F.lli Ibba",
+      "formato": "Supermercato",
+      "id": 127,
+      "slug_insegna": "non-solo-food---crai"
+    },
+    {
+      "regione": "Sardegna",
+      "provincia": "OR",
+      "citta": "Oristano",
+      "insegna": "Eurospin",
+      "gruppo": "Eurospin Italia",
+      "formato": "Hard Discount",
+      "id": 128,
+      "slug_insegna": "eurospin"
+    },
+    {
+      "regione": "Sardegna",
+      "provincia": "SS",
+      "citta": "Sassari",
+      "insegna": "IperPan",
+      "gruppo": "Gruppo Superemme",
+      "formato": "Ipermercato",
+      "id": 129,
+      "slug_insegna": "iperpan"
+    },
+    {
+      "regione": "Sardegna",
+      "provincia": "SU",
+      "citta": "Carbonia",
+      "insegna": "MD",
+      "gruppo": "MD S.p.A.",
+      "formato": "Discount",
+      "id": 130,
+      "slug_insegna": "md"
+    },
+    {
+      "regione": "Sicilia",
+      "provincia": "AG",
+      "citta": "Agrigento",
+      "insegna": "Paghi Poco",
+      "gruppo": "Rocchetta S.r.l.",
+      "formato": "Supermercato",
+      "id": 131,
+      "slug_insegna": "paghi-poco"
+    },
+    {
+      "regione": "Sicilia",
+      "provincia": "CL",
+      "citta": "Caltanissetta",
+      "insegna": "Decò",
+      "gruppo": "Gruppo Arena",
+      "formato": "Supermercato",
+      "id": 132,
+      "slug_insegna": "decò"
+    },
+    {
+      "regione": "Sicilia",
+      "provincia": "CT",
+      "citta": "Catania",
+      "insegna": "Spazio Conad",
+      "gruppo": "PAC 2000A Conad",
+      "formato": "Ipermercato",
+      "id": 133,
+      "slug_insegna": "spazio-conad"
+    },
+    {
+      "regione": "Sicilia",
+      "provincia": "CT",
+      "citta": "Catania",
+      "insegna": "SuperConveniente",
+      "gruppo": "Gruppo Arena",
+      "formato": "Supermercato",
+      "id": 134,
+      "slug_insegna": "superconveniente"
+    },
+    {
+      "regione": "Sicilia",
+      "provincia": "EN",
+      "citta": "Enna",
+      "insegna": "Eurospin",
+      "gruppo": "Eurospin Italia",
+      "formato": "Hard Discount",
+      "id": 135,
+      "slug_insegna": "eurospin"
+    },
+    {
+      "regione": "Sicilia",
+      "provincia": "ME",
+      "citta": "Messina",
+      "insegna": "Ipercoop",
+      "gruppo": "Coop Alleanza 3.0",
+      "formato": "Ipermercato",
+      "id": 136,
+      "slug_insegna": "ipercoop"
+    },
+    {
+      "regione": "Sicilia",
+      "provincia": "PA",
+      "citta": "Palermo",
+      "insegna": "Conad",
+      "gruppo": "PAC 2000A Conad",
+      "formato": "Supermercato",
+      "id": 137,
+      "slug_insegna": "conad"
+    },
+    {
+      "regione": "Sicilia",
+      "provincia": "PA",
+      "citta": "Palermo",
+      "insegna": "Ard Discount",
+      "gruppo": "Ergo / Gruppo Arena",
+      "formato": "Hard Discount",
+      "id": 138,
+      "slug_insegna": "ard-discount"
+    },
+    {
+      "regione": "Sicilia",
+      "provincia": "RG",
+      "citta": "Ragusa",
+      "insegna": "Il Centesimo",
+      "gruppo": "CDS S.p.A.",
+      "formato": "Supermercato",
+      "id": 139,
+      "slug_insegna": "il-centesimo"
+    },
+    {
+      "regione": "Sicilia",
+      "provincia": "SR",
+      "citta": "Siracusa",
+      "insegna": "Famila",
+      "gruppo": "CDS S.p.A.",
+      "formato": "Supermercato",
+      "id": 140,
+      "slug_insegna": "famila"
+    },
+    {
+      "regione": "Sicilia",
+      "provincia": "TP",
+      "citta": "Trapani",
+      "insegna": "Lidl",
+      "gruppo": "Lidl Italia",
+      "formato": "Discount",
+      "id": 141,
+      "slug_insegna": "lidl"
+    },
+    {
+      "regione": "Toscana",
+      "provincia": "AR",
+      "citta": "Arezzo",
+      "insegna": "Ipercoop",
+      "gruppo": "Unicoop Firenze",
+      "formato": "Ipermercato",
+      "id": 142,
+      "slug_insegna": "ipercoop"
+    },
+    {
+      "regione": "Toscana",
+      "provincia": "FI",
+      "citta": "Firenze",
+      "insegna": "Coop.fi",
+      "gruppo": "Unicoop Firenze",
+      "formato": "Supermercato",
+      "id": 143,
+      "slug_insegna": "coop.fi"
+    },
+    {
+      "regione": "Toscana",
+      "provincia": "FI",
+      "citta": "Firenze",
+      "insegna": "Esselunga",
+      "gruppo": "Esselunga S.p.A.",
+      "formato": "Supermercato",
+      "id": 144,
+      "slug_insegna": "esselunga"
+    },
+    {
+      "regione": "Toscana",
+      "provincia": "FI",
+      "citta": "Sesto Fiorentino",
+      "insegna": "Ipercoop",
+      "gruppo": "Unicoop Firenze",
+      "formato": "Ipermercato",
+      "id": 145,
+      "slug_insegna": "ipercoop"
+    },
+    {
+      "regione": "Toscana",
+      "provincia": "GR",
+      "citta": "Grosseto",
+      "insegna": "Conad",
+      "gruppo": "Conad Nord Ovest",
+      "formato": "Supermercato",
+      "id": 146,
+      "slug_insegna": "conad"
+    },
+    {
+      "regione": "Toscana",
+      "provincia": "LI",
+      "citta": "Livorno",
+      "insegna": "Penny Market",
+      "gruppo": "REWE Group",
+      "formato": "Discount",
+      "id": 147,
+      "slug_insegna": "penny-market"
+    },
+    {
+      "regione": "Toscana",
+      "provincia": "LU",
+      "citta": "Lucca",
+      "insegna": "Esselunga",
+      "gruppo": "Esselunga S.p.A.",
+      "formato": "Supermercato",
+      "id": 148,
+      "slug_insegna": "esselunga"
+    },
+    {
+      "regione": "Toscana",
+      "provincia": "MS",
+      "citta": "Massa",
+      "insegna": "Carrefour Market",
+      "gruppo": "Carrefour Italia",
+      "formato": "Supermercato",
+      "id": 149,
+      "slug_insegna": "carrefour-market"
+    },
+    {
+      "regione": "Toscana",
+      "provincia": "PI",
+      "citta": "Pisa",
+      "insegna": "Pam",
+      "gruppo": "Gruppo Pam",
+      "formato": "Supermercato",
+      "id": 150,
+      "slug_insegna": "pam"
+    },
+    {
+      "regione": "Toscana",
+      "provincia": "PT",
+      "citta": "Pistoia",
+      "insegna": "Eurospin",
+      "gruppo": "Eurospin Italia",
+      "formato": "Hard Discount",
+      "id": 151,
+      "slug_insegna": "eurospin"
+    },
+    {
+      "regione": "Toscana",
+      "provincia": "PO",
+      "citta": "Prato",
+      "insegna": "Lidl",
+      "gruppo": "Lidl Italia",
+      "formato": "Discount",
+      "id": 152,
+      "slug_insegna": "lidl"
+    },
+    {
+      "regione": "Toscana",
+      "provincia": "SI",
+      "citta": "Siena",
+      "insegna": "Coop.fi",
+      "gruppo": "Unicoop Firenze",
+      "formato": "Supermercato",
+      "id": 153,
+      "slug_insegna": "coop.fi"
+    },
+    {
+      "regione": "Trentino-Alto Adige",
+      "provincia": "BZ",
+      "citta": "Bolzano",
+      "insegna": "Interspar",
+      "gruppo": "Aspiag Service",
+      "formato": "Ipermercato",
+      "id": 154,
+      "slug_insegna": "interspar"
+    },
+    {
+      "regione": "Trentino-Alto Adige",
+      "provincia": "BZ",
+      "citta": "Bolzano",
+      "insegna": "MPreis",
+      "gruppo": "MPreis Italia",
+      "formato": "Supermercato",
+      "id": 155,
+      "slug_insegna": "mpreis"
+    },
+    {
+      "regione": "Trentino-Alto Adige",
+      "provincia": "TN",
+      "citta": "Trento",
+      "insegna": "Poli",
+      "gruppo": "Gruppo Poli",
+      "formato": "Supermercato",
+      "id": 156,
+      "slug_insegna": "poli"
+    },
+    {
+      "regione": "Trentino-Alto Adige",
+      "provincia": "TN",
+      "citta": "Trento",
+      "insegna": "IperPoli",
+      "gruppo": "Gruppo Poli",
+      "formato": "Ipermercato",
+      "id": 157,
+      "slug_insegna": "iperpoli"
+    },
+    {
+      "regione": "Trentino-Alto Adige",
+      "provincia": "TN",
+      "citta": "Rovereto",
+      "insegna": "Aldi",
+      "gruppo": "Aldi Italia",
+      "formato": "Discount",
+      "id": 158,
+      "slug_insegna": "aldi"
+    },
+    {
+      "regione": "Umbria",
+      "provincia": "PG",
+      "citta": "Perugia",
+      "insegna": "Conad",
+      "gruppo": "PAC 2000A Conad",
+      "formato": "Supermercato",
+      "id": 159,
+      "slug_insegna": "conad"
+    },
+    {
+      "regione": "Umbria",
+      "provincia": "PG",
+      "citta": "Collestrada",
+      "insegna": "Ipercoop",
+      "gruppo": "Coop Centro Italia",
+      "formato": "Ipermercato",
+      "id": 160,
+      "slug_insegna": "ipercoop"
+    },
+    {
+      "regione": "Umbria",
+      "provincia": "PG",
+      "citta": "Foligno",
+      "insegna": "Gala",
+      "gruppo": "Gruppo L'Abbondanza",
+      "formato": "Supermercato",
+      "id": 161,
+      "slug_insegna": "gala"
+    },
+    {
+      "regione": "Umbria",
+      "provincia": "TR",
+      "citta": "Terni",
+      "insegna": "Spazio Conad",
+      "gruppo": "PAC 2000A Conad",
+      "formato": "Ipermercato",
+      "id": 162,
+      "slug_insegna": "spazio-conad"
+    },
+    {
+      "regione": "Umbria",
+      "provincia": "TR",
+      "citta": "Terni",
+      "insegna": "Eurospin",
+      "gruppo": "Eurospin Italia",
+      "formato": "Hard Discount",
+      "id": 163,
+      "slug_insegna": "eurospin"
+    },
+    {
+      "regione": "Valle d'Aosta",
+      "provincia": "AO",
+      "citta": "Aosta",
+      "insegna": "Conad",
+      "gruppo": "Conad Nord Ovest",
+      "formato": "Supermercato",
+      "id": 164,
+      "slug_insegna": "conad"
+    },
+    {
+      "regione": "Valle d'Aosta",
+      "provincia": "AO",
+      "citta": "Sarre",
+      "insegna": "Ipercoop",
+      "gruppo": "Nova Coop",
+      "formato": "Ipermercato",
+      "id": 165,
+      "slug_insegna": "ipercoop"
+    },
+    {
+      "regione": "Valle d'Aosta",
+      "provincia": "AO",
+      "citta": "Quart",
+      "insegna": "Gros Cidac",
+      "gruppo": "Cidac S.r.l.",
+      "formato": "Ipermercato",
+      "id": 166,
+      "slug_insegna": "gros-cidac"
+    },
+    {
+      "regione": "Valle d'Aosta",
+      "provincia": "AO",
+      "citta": "Aosta",
+      "insegna": "Lidl",
+      "gruppo": "Lidl Italia",
+      "formato": "Discount",
+      "id": 167,
+      "slug_insegna": "lidl"
+    },
+    {
+      "regione": "Veneto",
+      "provincia": "BL",
+      "citta": "Belluno",
+      "insegna": "Kanguro",
+      "gruppo": "Supermercati Kanguro",
+      "formato": "Supermercato",
+      "id": 168,
+      "slug_insegna": "kanguro"
+    },
+    {
+      "regione": "Veneto",
+      "provincia": "PD",
+      "citta": "Padova",
+      "insegna": "Alì / Alìper",
+      "gruppo": "Alì S.p.A.",
+      "formato": "Supermercato",
+      "id": 169,
+      "slug_insegna": "alì---alìper"
+    },
+    {
+      "regione": "Veneto",
+      "provincia": "PD",
+      "citta": "Padova",
+      "insegna": "Interspar",
+      "gruppo": "Aspiag Service",
+      "formato": "Ipermercato",
+      "id": 170,
+      "slug_insegna": "interspar"
+    },
+    {
+      "regione": "Veneto",
+      "provincia": "RO",
+      "citta": "Rovigo",
+      "insegna": "Iper Tosano",
+      "gruppo": "Supermercati Tosano",
+      "formato": "Ipermercato",
+      "id": 171,
+      "slug_insegna": "iper-tosano"
+    },
+    {
+      "regione": "Veneto",
+      "provincia": "TV",
+      "citta": "Treviso",
+      "insegna": "Maxì",
+      "gruppo": "Gruppo Vega",
+      "formato": "Supermercato",
+      "id": 172,
+      "slug_insegna": "maxì"
+    },
+    {
+      "regione": "Veneto",
+      "provincia": "VE",
+      "citta": "Venezia / Mestre",
+      "insegna": "Panorama",
+      "gruppo": "Gruppo Pam",
+      "formato": "Ipermercato",
+      "id": 173,
+      "slug_insegna": "panorama"
+    },
+    {
+      "regione": "Veneto",
+      "provincia": "VE",
+      "citta": "Venezia",
+      "insegna": "Prix Quality",
+      "gruppo": "Prix Quality S.p.A.",
+      "formato": "Hard Discount",
+      "id": 174,
+      "slug_insegna": "prix-quality"
+    },
+    {
+      "regione": "Veneto",
+      "provincia": "VR",
+      "citta": "Verona",
+      "insegna": "Esselunga",
+      "gruppo": "Esselunga S.p.A.",
+      "formato": "Supermercato",
+      "id": 175,
+      "slug_insegna": "esselunga"
+    },
+    {
+      "regione": "Veneto",
+      "provincia": "VR",
+      "citta": "San Martino Buon Albergo",
+      "insegna": "Iper Tosano",
+      "gruppo": "Supermercati Tosano",
+      "formato": "Ipermercato",
+      "id": 176,
+      "slug_insegna": "iper-tosano"
+    },
+    {
+      "regione": "Veneto",
+      "provincia": "VR",
+      "citta": "Verona",
+      "insegna": "Eurospin",
+      "gruppo": "Eurospin Italia",
+      "formato": "Hard Discount",
+      "id": 177,
+      "slug_insegna": "eurospin"
+    },
+    {
+      "regione": "Veneto",
+      "provincia": "VI",
+      "citta": "Vicenza",
+      "insegna": "Emisfero",
+      "gruppo": "Gruppo Unicomm",
+      "formato": "Ipermercato",
+      "id": 178,
+      "slug_insegna": "emisfero"
+    },
+    {
+      "regione": "Veneto",
+      "provincia": "VI",
+      "citta": "Vicenza",
+      "insegna": "Famila",
+      "gruppo": "Gruppo Unicomm",
+      "formato": "Supermercato",
+      "id": 179,
+      "slug_insegna": "famila"
+    }
+  ]
+}
