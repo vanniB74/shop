@@ -1,0 +1,27 @@
+{
+  "name": "Carrello Giusto - Metamotore Volantini",
+  "short_name": "Carrello Giusto",
+  "description": "Confronta la tua lista della spesa con i volantini dei supermercati vicini, inclusi sostituzioni approvate e costo carburante A/R. Webmaster e sviluppatore: Giovanni Burdi (gianniburdi@gmail.com).",
+  "id": "/?source=pwa",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait-primary",
+  "lang": "it-IT",
+  "dir": "ltr",
+  "background_color": "#1D1813",
+  "theme_color": "#0F5132",
+  "categories": ["shopping", "lifestyle", "utilities"],
+  "prefer_related_applications": false,
+  "icons": [
+    { "src": "/icons/icon-192x192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512x512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-maskable-192x192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "/icons/icon-maskable-512x512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Lista della Spesa", "short_name": "Lista", "description": "Apri la lista della spesa della famiglia", "url": "/?tab=lista", "icons": [{ "src": "/icons/icon-192x192.png", "sizes": "192x192" }] },
+    { "name": "Confronto Volantini", "short_name": "Confronta", "description": "Calcola il supermercato più conveniente", "url": "/?tab=confronto", "icons": [{ "src": "/icons/icon-192x192.png", "sizes": "192x192" }] }
+  ]
+}

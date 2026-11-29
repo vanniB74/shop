@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <title>Carrello Giusto - Metamotore volantini</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Confronta la lista della spesa con i volantini dei supermercati vicini, con sostituzioni approvate e costo del carburante andata e ritorno.">
+  <meta name="theme-color" content="#0F5132">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="icon" href="/icons/favicon-64.png" type="image/png">
+  <link rel="apple-touch-icon" href="/icons/icon-192x192.png">
+  <link rel="preload" href="/fonts/outfit.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <img src="/icons/icon-192x192.png" alt="" width="34" height="34">
+      <b>CarrelloGiusto.</b>
+      <span class="chip">BETA</span>
+    </div>
+    <div class="where" aria-label="Zona del prototipo">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+      Bari, Puglia
+    </div>
+  </header>
+  <div class="shell">
+    <nav class="nav" id="nav" aria-label="Sezioni"></nav>
+    <main id="view" tabindex="-1" aria-live="polite"><p class="muted">Caricamento…</p></main>
+  </div>
+  <div id="toast" class="toast" role="status" hidden></div>
+  <noscript><p style="padding:16px">Carrello Giusto richiede JavaScript attivo.</p></noscript>
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>
